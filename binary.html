@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>النظام الثنائي: كيف يفهم الحاسب الأرقام؟</title>
+<style>
+  :root{
+    --ink:#12232e; --muted:#5b6b76; --line:#e2e8ee; --bg:#f6f8fa;
+    --brand:#0f6e6e; --brand-soft:#e6f4f4; --ok:#1b7f4b; --ok-soft:#e7f6ee;
+    --bad:#b3352b; --bad-soft:#fbeceb; --gold:#b8860b;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Segoe UI","Noto Naskh Arabic",Tahoma,Arial,sans-serif;
+    line-height:1.9; font-size:17px;
+  }
+  .wrap{max-width:820px; margin:0 auto; padding:24px 18px 80px}
+  header.lesson{
+    background:linear-gradient(135deg,#0f6e6e,#0b4f57); color:#fff;
+    border-radius:18px; padding:26px 24px; margin-bottom:22px;
+  }
+  header.lesson h1{margin:0 0 6px; font-size:26px; line-height:1.4}
+  header.lesson .meta{font-size:14px; opacity:.92}
+  .chips{display:flex; gap:8px; flex-wrap:wrap; margin-top:14px}
+  .chip{background:rgba(255,255,255,.16); border:1px solid rgba(255,255,255,.28);
+        padding:4px 12px; border-radius:999px; font-size:13px}
+  section.card{
+    background:#fff; border:1px solid var(--line); border-radius:16px;
+    padding:22px; margin-bottom:18px;
+  }
+  section.card h2{margin:0 0 12px; font-size:19px; color:var(--brand)}
+  section.card h3{margin:18px 0 6px; font-size:17px}
+  ul.goals{margin:0; padding-inline-start:22px}
+  ul.goals li{margin-bottom:6px}
+  .body p{margin:0 0 10px}
+  .quiz-top{display:flex; justify-content:space-between; align-items:center; gap:10px; margin-bottom:6px}
+  .progress{height:8px; background:var(--line); border-radius:999px; overflow:hidden; margin-bottom:18px}
+  .progress > i{display:block; height:100%; width:0; background:var(--brand); transition:width .25s}
+  .q{border:1px solid var(--line); border-radius:14px; padding:16px; margin-bottom:14px}
+  .q .num{font-size:13px; color:var(--muted); margin-bottom:4px}
+  .q .text{font-weight:600; margin-bottom:10px}
+  .opt{display:block; width:100%; text-align:start; background:#fff; border:1px solid var(--line);
+       border-radius:10px; padding:11px 14px; margin-bottom:8px; cursor:pointer;
+       font:inherit; color:inherit; transition:.15s}
+  .opt:hover:not(:disabled){border-color:var(--brand); background:var(--brand-soft)}
+  .opt:disabled{cursor:default}
+  .opt.correct{background:var(--ok-soft); border-color:var(--ok); font-weight:600}
+  .opt.wrong{background:var(--bad-soft); border-color:var(--bad)}
+  .why{display:none; font-size:15px; color:var(--muted); background:var(--bg);
+       border-radius:10px; padding:10px 12px; margin-top:4px}
+  .why.show{display:block}
+  .score{
+    display:none; background:var(--brand-soft); border:1px solid #bfe0e0;
+    border-radius:14px; padding:18px; text-align:center; margin-top:8px;
+  }
+  .score.show{display:block}
+  .score b{font-size:30px; color:var(--brand); display:block; line-height:1.3}
+  .btns{display:flex; gap:10px; flex-wrap:wrap; margin-top:14px}
+  button.action{
+    font:inherit; cursor:pointer; border-radius:10px; padding:10px 18px;
+    border:1px solid var(--brand); background:var(--brand); color:#fff;
+  }
+  button.ghost{background:#fff; color:var(--brand)}
+  footer.note{font-size:13px; color:var(--muted); text-align:center; margin-top:26px}
+  table.key{width:100%; border-collapse:collapse; font-size:15px; margin-top:8px}
+  table.key th, table.key td{border:1px solid var(--line); padding:8px 10px; text-align:start}
+  table.key th{background:var(--bg)}
+  #answerKey{display:none}
+  #answerKey.show{display:block}
+  @media print{
+    body{background:#fff}
+    .btns, .quiz-top .chip{display:none}
+    section.card{break-inside:avoid; border-color:#ccc}
+    #answerKey{display:block !important}
+    .why{display:block !important; background:#fff; border:1px dashed #ccc}
+  }
+</style>
+<style>
+  :root{--brand:#0f6e6e; --brand-soft:#e6f4f4}
+  header.lesson{background:linear-gradient(135deg,#0f6e6e,#0b4f57)}
+  .score{border-color:#bfe0e0}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="lesson">
+    <h1 id="lessonTitle">عنوان الدرس</h1>
+    <div class="meta" id="lessonMeta"></div>
+    <div class="chips" id="lessonChips"></div>
+  </header>
+
+  <section class="card">
+    <h2>أهداف الدرس</h2>
+    <ul class="goals" id="goals"></ul>
+  </section>
+
+  <section class="card body" id="content"></section>
+
+  <section class="card">
+    <h2>اختبر نفسك</h2>
+    <div class="quiz-top">
+      <span class="chip" id="qcount"></span>
+      <span class="chip" id="qscore">النقاط: ٠</span>
+    </div>
+    <div class="progress"><i id="bar"></i></div>
+    <div id="quiz"></div>
+    <div class="score" id="final">
+      <b id="finalNum">0 / 0</b>
+      <span id="finalMsg"></span>
+    </div>
+    <div class="btns">
+      <button class="action ghost" onclick="window.print()">طباعة / حفظ PDF</button>
+      <button class="action ghost" onclick="toggleKey()">مفتاح الإجابة للمعلم</button>
+      <button class="action" onclick="restart()">إعادة المحاولة</button>
+    </div>
+  </section>
+
+  <section class="card" id="answerKey">
+    <h2>مفتاح الإجابة (للمعلم)</h2>
+    <table class="key"><thead><tr><th>#</th><th>الإجابة الصحيحة</th><th>سبب الاختيار</th></tr></thead>
+      <tbody id="keyBody"></tbody></table>
+  </section>
+
+  <footer class="note">درس تفاعلي بصفحة واحدة — يعمل دون إنترنت • تصحيح تلقائي • مفتاح إجابة للمعلم</footer>
+</div>
+
+<script>
+/* ============================================================
+   عدّل من هنا فقط. كل حاجة تحت السطر ده بتترسم تلقائيًا.
+   ============================================================ */
+const LESSON = {
+  "title": "النظام الثنائي: كيف يفهم الحاسب الأرقام؟",
+  "subject": "الحاسب وتكنولوجيا المعلومات",
+  "grade": "الصف الأول الثانوي",
+  "author": "إعداد: م. عماد رمضان",
+  "duration": "٤٥ دقيقة",
+  "objectives": [
+    "يوضّح لماذا يستخدم الحاسب النظام الثنائي بدلًا من العشري.",
+    "يحوّل عددًا ثنائيًا إلى مكافئه العشري بجمع أوزان الخانات.",
+    "يحوّل عددًا عشريًا صغيرًا إلى النظام الثنائي بالقسمة المتكررة.",
+    "يحسب عدد القيم التي يمكن تمثيلها بعدد محدّد من البتات."
+  ],
+  "sections": [
+    {
+      "heading": "١) النظام العشري الذي نستخدمه",
+      "body": [
+        "النظام العشري أساسه ١٠، ويستخدم عشرة رموز من ٠ إلى ٩. وقيمة الرقم فيه تتحدّد بموضعه: في العدد ٣٤٧ الرقم ٧ في خانة الآحاد ويساوي ٧، والرقم ٤ في خانة العشرات ويساوي ٤٠، والرقم ٣ في خانة المئات ويساوي ٣٠٠.",
+        "كل خانة إلى اليسار تساوي عشرة أمثال التي على يمينها، لأن الأساس هو ١٠."
+      ]
+    },
+    {
+      "heading": "٢) لماذا الثنائي؟",
+      "body": [
+        "دوائر الحاسب الإلكترونية تعمل على حالتين لا ثالث لهما: يوجد تيار أو لا يوجد، أي تشغيل أو إيقاف. لذلك يمثّل الحاسب كل شيء برمزين فقط: ١ و٠.",
+        "النظام الثنائي أساسه ٢، ويستخدم رمزين فقط. وكل خانة إلى اليسار تساوي ضعف التي على يمينها: ١، ثم ٢، ثم ٤، ثم ٨، ثم ١٦، ثم ٣٢، ثم ٦٤، ثم ١٢٨."
+      ]
+    },
+    {
+      "heading": "٣) من الثنائي إلى العشري",
+      "body": [
+        "نكتب أوزان الخانات فوقها، ثم نجمع أوزان الخانات التي فيها الرقم ١ ونهمل التي فيها ٠.",
+        "مثال: العدد ١٠١١. أوزانه من اليمين: ١ و٢ و٤ و٨. الخانات التي فيها ١ هي الأولى والثانية والرابعة، فالمجموع ١ + ٢ + ٨ = ١١."
+      ]
+    },
+    {
+      "heading": "٤) من العشري إلى الثنائي",
+      "body": [
+        "نقسم العدد على ٢ قسمة صحيحة، ونسجّل الباقي (٠ أو ١)، ثم نقسم الناتج على ٢، ونكرّر حتى يصبح الناتج صفرًا. وأخيرًا نقرأ البواقي من أسفل إلى أعلى.",
+        "مثال: العدد ١٣. قسمة ١٣ على ٢ تساوي ٦ والباقي ١، ثم ٦ على ٢ تساوي ٣ والباقي ٠، ثم ٣ على ٢ تساوي ١ والباقي ١، ثم ١ على ٢ تساوي ٠ والباقي ١. نقرأ من أسفل لأعلى فنحصل على ١١٠١."
+      ]
+    },
+    {
+      "heading": "٥) البت والبايت",
+      "body": [
+        "الخانة الواحدة في النظام الثنائي تُسمّى بت، وتأخذ القيمة ٠ أو ١. والبايت يساوي ٨ بت.",
+        "وبـ ن من البتات يمكن تمثيل ٢ أس ن قيمة مختلفة، من الصفر إلى ٢ أس ن ناقص واحد. فـ ٣ بتات تمثّل ٨ قيم من ٠ إلى ٧، و٤ بتات تمثّل ١٦ قيمة من ٠ إلى ١٥."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q": "ما قيمة العدد الثنائي ١٠١١ في النظام العشري؟",
+      "options": [
+        "١١",
+        "١٣",
+        "٢٢",
+        "٩"
+      ],
+      "answer": 0,
+      "why": "نجمع أوزان الخانات التي فيها ١: ١ + ٢ + ٨ = ١١."
+    },
+    {
+      "q": "كيف يُكتب العدد العشري ٥ في النظام الثنائي؟",
+      "options": [
+        "١١١",
+        "١٠٠",
+        "١٠١",
+        "٥٠١"
+      ],
+      "answer": 2,
+      "why": "٥ = ٤ + ١، أي وزن الخانة الثالثة ووزن الخانة الأولى، فيكون الناتج ١٠١."
+    },
+    {
+      "q": "ما أكبر عدد عشري يمكن تمثيله باستخدام ٤ بتات؟",
+      "options": [
+        "٤",
+        "٨",
+        "١٥",
+        "١٦"
+      ],
+      "answer": 2,
+      "why": "٤ بتات تمثّل ١٦ قيمة تبدأ من ٠، فآخرها ١٥ وهو العدد ١١١١."
+    },
+    {
+      "q": "كم قيمة مختلفة يمكن تمثيلها باستخدام ٣ بتات؟",
+      "options": [
+        "٣",
+        "٨",
+        "٦",
+        "٩"
+      ],
+      "answer": 1,
+      "why": "عدد القيم يساوي ٢ أس عدد البتات، أي ٢ أس ٣ = ٨ قيم من ٠ إلى ٧."
+    },
+    {
+      "q": "ما قيمة العدد الثنائي ١٠٠٠٠٠٠٠ في النظام العشري؟",
+      "options": [
+        "٢٥٦",
+        "١٢٨",
+        "٥١٢",
+        "٨٠"
+      ],
+      "answer": 0,
+      "why": "الرقم ١ في الخانة التاسعة من اليمين، ووزنها ٢ أس ٨ = ٢٥٦، وباقي الخانات أصفار."
+    },
+    {
+      "q": "أي الرموز الآتية لا يُستخدم في النظام الثنائي؟",
+      "options": [
+        "٠",
+        "١",
+        "٢",
+        "كلها مستخدمة"
+      ],
+      "answer": 2,
+      "why": "النظام الثنائي يستخدم الرمزين ٠ و١ فقط، والرقم ٢ لا وجود له فيه."
+    },
+    {
+      "q": "كيف يُكتب العدد العشري ١٣ في النظام الثنائي؟",
+      "options": [
+        "١٠١١",
+        "١١١٠",
+        "١٠٠١",
+        "١١٠١"
+      ],
+      "answer": 3,
+      "why": "١٣ = ٨ + ٤ + ١، أي الخانات ١ و٣ و٤ من اليمين، فيكون الناتج ١١٠١. وبالقسمة المتكررة على ٢ نحصل على البواقي ١ ثم ٠ ثم ١ ثم ١، ونقرأها من أسفل لأعلى."
+    },
+    {
+      "q": "ما ناتج جمع ١١١١ + ١ في النظام الثنائي؟",
+      "options": [
+        "١٠٠٠٠",
+        "١٠٠٠",
+        "١١١١٠",
+        "١٠٠١"
+      ],
+      "answer": 0,
+      "why": "١١١١ يساوي ١٥، وبإضافة ١ يصبح ١٦، والعدد ١٦ في الثنائي هو ١٠٠٠٠ لأن وزن الخانة الخامسة ١٦."
+    },
+    {
+      "q": "لماذا يستخدم الحاسب النظام الثنائي في تمثيل البيانات؟",
+      "options": [
+        "لأنه أسرع من النظام العشري في كل العمليات",
+        "لأن دوائره الإلكترونية تعمل على حالتين فقط: تشغيل وإيقاف",
+        "لأن الإنسان لا يستطيع قراءة الأعداد الطويلة",
+        "لأن النظام العشري يحتاج ذاكرة أكبر"
+      ],
+      "answer": 1,
+      "why": "الدوائر الرقمية تميّز بين حالتين كهربائيتين، فالحالتان تناسبان الرمزين ٠ و١ مباشرة، وليس لأن الثنائي أسرع أو لأن العشري يحتاج ذاكرة أكبر."
+    },
+    {
+      "q": "كيف يُكتب العدد العشري ٢٥ في النظام الثنائي؟",
+      "options": [
+        "١٠٠١١",
+        "١١٠١٠",
+        "١١٠٠١",
+        "١٠١٠١"
+      ],
+      "answer": 2,
+      "why": "٢٥ = ١٦ + ٨ + ١، أي الخانات ١ و٤ و٥ من اليمين، فيكون الناتج ١١٠٠١."
+    }
+  ]
+};
+
+/* ============================================================
+   ما تعدّلش تحت السطر ده إلا لو فاهم.
+   ============================================================ */
+function ar(n){ return String(n).replace(/[0-9]/g, function(d){ return '٠١٢٣٤٥٦٧٨٩'[+d]; }); }
+
+(function(){
+  document.getElementById('lessonTitle').textContent = LESSON.title;
+  document.getElementById('lessonMeta').textContent =
+    [LESSON.subject, LESSON.grade, LESSON.duration, LESSON.author].filter(Boolean).join(" • ");
+  document.getElementById('lessonChips').innerHTML =
+    ['<span class="chip">درس تفاعلي</span>',
+     '<span class="chip">' + ar(LESSON.questions.length) + ' سؤال</span>',
+     '<span class="chip">تصحيح تلقائي</span>'].join("");
+
+  document.getElementById('goals').innerHTML =
+    LESSON.objectives.map(function(o){ return '<li>' + o + '</li>'; }).join("");
+
+  document.getElementById('content').innerHTML =
+    LESSON.sections.map(function(s){
+      return '<h3>' + s.heading + '</h3>' +
+        s.body.map(function(p){ return '<p>' + p + '</p>'; }).join("");
+    }).join("");
+
+  document.getElementById('qcount').textContent = ar(LESSON.questions.length) + ' سؤال';
+  document.getElementById('keyBody').innerHTML = LESSON.questions.map(function(q,i){
+    return '<tr><td>' + ar(i+1) + '</td><td>' + q.options[q.answer] + '</td><td>' + q.why + '</td></tr>';
+  }).join("");
+
+  render();
+})();
+
+var state = { answered: 0, score: 0 };
+
+function render(){
+  var quiz = document.getElementById('quiz');
+  quiz.innerHTML = "";
+  LESSON.questions.forEach(function(q, i){
+    var box = document.createElement('div');
+    box.className = 'q';
+    var head = '<div class="num">سؤال ' + ar(i+1) + ' من ' + ar(LESSON.questions.length) + '</div>' +
+               '<div class="text">' + q.q + '</div>';
+    var opts = q.options.map(function(o, j){
+      return '<button class="opt" data-q="' + i + '" data-o="' + j + '">' + o + '</button>';
+    }).join("");
+    var why = '<div class="why" id="why-' + i + '">' + q.why + '</div>';
+    box.innerHTML = head + opts + why;
+    quiz.appendChild(box);
+  });
+  quiz.querySelectorAll('.opt').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var qi = +btn.dataset.q, oi = +btn.dataset.o;
+      answer(qi, oi);
+    });
+  });
+}
+
+function answer(qi, oi){
+  var q = LESSON.questions[qi];
+  var box = document.querySelectorAll('.q')[qi];
+  if (box.dataset.done) return;
+  box.dataset.done = "1";
+  var buttons = box.querySelectorAll('.opt');
+  buttons.forEach(function(b, j){
+    b.disabled = true;
+    if (j === q.answer) b.classList.add('correct');
+    if (j === oi && oi !== q.answer) b.classList.add('wrong');
+  });
+  document.getElementById('why-' + qi).classList.add('show');
+  state.answered++;
+  if (oi === q.answer) state.score++;
+  document.getElementById('qscore').textContent = 'النقاط: ' + ar(state.score);
+  document.getElementById('bar').style.width =
+    Math.round(state.answered / LESSON.questions.length * 100) + '%';
+  if (state.answered === LESSON.questions.length) finish();
+}
+
+function finish(){
+  var f = document.getElementById('final');
+  document.getElementById('finalNum').textContent = ar(state.score) + ' / ' + ar(LESSON.questions.length);
+  var pct = state.score / LESSON.questions.length;
+  document.getElementById('finalMsg').textContent =
+    pct === 1 ? 'ممتاز! فهمت الدرس كامل.' :
+    pct >= 0.6 ? 'كويس. راجع الأسئلة اللي غلطت فيها.' :
+    'محتاج تراجع الدرس تاني، وبعدها أعد الاختبار.';
+  f.classList.add('show');
+}
+
+function restart(){
+  state = { answered: 0, score: 0 };
+  document.getElementById('final').classList.remove('show');
+  document.getElementById('qscore').textContent = 'النقاط: ٠';
+  document.getElementById('bar').style.width = '0';
+  document.querySelectorAll('.why').forEach(function(w){ w.classList.remove('show'); });
+  render();
+}
+
+function toggleKey(){
+  document.getElementById('answerKey').classList.toggle('show');
+}
+</script>
+</body>
+</html>
