@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>عماد رمضان · دروس تفاعلية بالعربية</title>
+<meta name="description" content="دروس تفاعلية بالعربية تعمل على الهاتف والكمبيوتر: شرح، أمثلة محلولة، واختبار يصحّح نفسه.">
+<style>
+  :root{
+    --ink:#12232e; --muted:#5b6b76; --line:#e2e8ee; --bg:#f6f8fa;
+    --brand:#0f6e6e; --brand-dark:#0b4f57; --soft:#e6f4f4;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Segoe UI","Noto Naskh Arabic",Tahoma,Arial,sans-serif;
+    line-height:1.85; font-size:17px;
+  }
+  .wrap{max-width:1000px; margin:0 auto; padding:24px 18px 60px}
+  header.top{
+    background:linear-gradient(135deg,#0f6e6e,#0b4f57); color:#fff;
+    border-radius:18px; padding:30px 26px; margin-bottom:26px;
+  }
+  header.top h1{margin:0 0 8px; font-size:27px; line-height:1.4}
+  header.top p{margin:0; font-size:15.5px; opacity:.94; max-width:660px}
+  .rule{margin-top:16px; height:1px; background:rgba(255,255,255,.25)}
+  .rule + p{margin-top:14px; font-size:14px; opacity:.9}
+  h2.sec{font-size:19px; color:var(--brand); margin:0 0 16px}
+  .grid{display:grid; gap:18px}
+  @media(min-width:700px){ .grid{grid-template-columns:repeat(2,1fr)} }
+  @media(min-width:960px){ .grid{grid-template-columns:repeat(3,1fr)} }
+  .card{
+    background:#fff; border:1px solid var(--line); border-radius:16px;
+    overflow:hidden; display:flex; flex-direction:column;
+    transition:box-shadow .15s ease, transform .15s ease;
+  }
+  .card:hover{box-shadow:0 8px 24px rgba(15,110,110,.14); transform:translateY(-2px)}
+  .band{
+    height:86px; display:flex; align-items:center; justify-content:space-between;
+    padding:0 20px; color:#fff; font-size:15px; letter-spacing:.2px;
+  }
+  .band .sub{font-weight:700; font-size:16px}
+  .band .num{font-size:26px; font-weight:700; opacity:.45}
+  .band.teal{background:linear-gradient(135deg,#0f6e6e,#0b4f57)}
+  .band.blue{background:linear-gradient(135deg,#1f4e8c,#12345f)}
+  .band.red{background:linear-gradient(135deg,#8c1f2e,#5f1220)}
+  .body{padding:18px 18px 20px; display:flex; flex-direction:column; flex:1}
+  .chip{
+    align-self:flex-start; background:var(--soft); color:var(--brand-dark);
+    border-radius:999px; padding:3px 12px; font-size:13px; margin-bottom:12px;
+  }
+  .card h3{margin:0 0 16px; font-size:17.5px; line-height:1.6; flex:1}
+  .go{
+    display:inline-block; text-align:center; text-decoration:none;
+    background:var(--brand); color:#fff; border-radius:12px;
+    padding:11px 18px; font-size:15.5px; font-weight:600;
+  }
+  .go:hover{background:var(--brand-dark)}
+  footer{
+    margin-top:34px; padding-top:18px; border-top:1px solid var(--line);
+    color:var(--muted); font-size:14px; text-align:center;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <h1>عماد رمضان</h1>
+    <p>أصمّم دروساً تفاعلية بالعربية تعمل على الهاتف والكمبيوتر: شرح مبسّط، أمثلة محلولة، واختبار في نهاية الدرس يصحّح نفسه ويشرح سبب الإجابة.</p>
+    <div class="rule"></div>
+    <p>ثلاثة دروس تجريبية جاهزة. افتح أي درس وجرّبه بنفسك.</p>
+  </header>
+
+  <h2 class="sec">دروس تجريبية</h2>
+
+  <div class="grid">
+
+    <article class="card">
+      <div class="band teal"><span class="sub">لغة عربية</span><span class="num">٠١</span></div>
+      <div class="body">
+        <span class="chip">الصف السابع</span>
+        <h3>الهمزة المتوسطة: على أي حرف نكتبها؟</h3>
+        <a class="go" href="hamza.html">افتح الدرس</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="band blue"><span class="sub">رياضيات</span><span class="num">٠٢</span></div>
+      <div class="body">
+        <span class="chip">الصف الثامن</span>
+        <h3>نظرية فيثاغورس: العلاقة التي تحكم المثلث القائم</h3>
+        <a class="go" href="pythagoras.html">افتح الدرس</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="band red"><span class="sub">حاسب وتكنولوجيا المعلومات</span><span class="num">٠٣</span></div>
+      <div class="body">
+        <span class="chip">الصف التاسع</span>
+        <h3>النظام الثنائي: كيف يفهم الحاسب الأرقام؟</h3>
+        <a class="go" href="binary.html">افتح الدرس</a>
+      </div>
+    </article>
+
+  </div>
+
+  <footer>
+    إعداد: عماد رمضان · دروس تفاعلية بالعربية
+  </footer>
+
+</div>
+</body>
+</html>
