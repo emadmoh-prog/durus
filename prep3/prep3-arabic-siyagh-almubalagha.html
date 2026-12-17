@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>اللغة العربية — القواعد النحوية: صيغ المبالغة</title>
+<style>:root{--ink:#12212e;--muted:#5b7080;--line:#dfe7ee;--bg:#eef3f7;--card:#fff;--brand:#0f6f6c;--brand2:#124b7a;--ok:#1a7f4b;--bad:#b3261e;--warn:#a5620a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI",Tahoma,"Noto Kufi Arabic",Arial,sans-serif;line-height:1.85;font-size:17px}
+.wrap{max-width:820px;margin:0 auto;padding:0 14px 90px}
+header.top{background:linear-gradient(135deg,var(--brand2),var(--brand));color:#fff;padding:26px 18px 22px;border-radius:0 0 22px 22px;box-shadow:0 6px 18px rgba(18,75,122,.18)}
+header.top .kicker{font-size:13px;opacity:.85;letter-spacing:.3px}
+header.top h1{margin:6px 0 4px;font-size:26px;line-height:1.4}
+header.top .sub{font-size:14px;opacity:.92}
+.src{margin-top:12px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);border-radius:10px;padding:8px 12px;font-size:13px}
+.bar{position:sticky;top:0;z-index:9;background:#fff;border-bottom:1px solid var(--line);padding:8px 14px;display:flex;gap:10px;align-items:center;font-size:14px;box-shadow:0 2px 8px rgba(0,0,0,.04)}
+.bar .track{flex:1;height:9px;background:#e3eaf1;border:1px solid #d3dee8;border-radius:99px;overflow:hidden}
+.bar .fill{height:100%;width:0;background:linear-gradient(90deg,var(--brand),var(--brand2));transition:width .3s}
+.bar b{font-variant-numeric:tabular-nums}
+.intro{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:16px 0}
+.intro h2{margin:0 0 8px;font-size:18px}
+.intro ul{margin:8px 0 0;padding-inline-start:20px}
+.intro li{margin:4px 0}
+.sec{margin:26px 0 10px;display:flex;align-items:center;gap:10px}
+.sec h2{margin:0;font-size:20px;color:var(--brand2)}
+.sec .n{background:var(--brand2);color:#fff;border-radius:10px;padding:2px 10px;font-size:14px}
+.teach{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:10px 0}
+.teach h3{margin:14px 0 6px;font-size:17px;color:var(--brand)}
+.teach h3:first-child{margin-top:0}
+.teach ul{margin:6px 0;padding-inline-start:22px}
+.teach li{margin:3px 0}
+.note{background:#fff8e6;border:1px solid #f0dfae;border-radius:10px;padding:8px 12px;font-size:14px;color:#6b4b06;margin:10px 0}
+.q{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:12px 0}
+.q .head{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:6px}
+.q .num{background:#eaf2f6;color:var(--brand2);font-weight:700;border-radius:8px;padding:1px 9px;font-size:14px}
+.chip{font-size:12px;border-radius:99px;padding:1px 9px;border:1px solid var(--line);color:var(--muted)}
+.chip.mcq{background:#e8f3ff;border-color:#c3dcf7;color:#15527f}
+.chip.open{background:#f4ecff;border-color:#ddc9f7;color:#5b2b93}
+.chip.act{background:#e9f7ef;border-color:#c4e6d3;color:#1a7f4b}
+.tag{font-size:12px;color:var(--muted);background:#f2f5f8;border-radius:99px;padding:1px 9px}
+.q .txt{font-weight:600;margin:4px 0 10px}
+.mapbox{background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px;text-align:center}
+.mapbox img{max-width:100%;height:auto;border-radius:8px}
+.opts{display:grid;gap:8px}
+.opt{display:flex;gap:10px;align-items:flex-start;background:#f8fafc;border:1.5px solid var(--line);border-radius:10px;padding:9px 12px;cursor:pointer;text-align:start;font:inherit;color:inherit;transition:.15s}
+.opt:hover{border-color:#b9cfdd;background:#f2f8fb}
+.opt .ltr{font-weight:700;color:var(--brand2);min-width:18px}
+.opt.sel{border-color:var(--brand2);background:#eaf3fb}
+.opt.ok{border-color:var(--ok);background:#eaf7f0}
+.opt.bad{border-color:var(--bad);background:#fdeeed}
+.opt[disabled]{cursor:default;opacity:1}
+.fb{margin-top:10px;border-radius:10px;padding:10px 12px;font-size:15px;display:none}
+.fb.show{display:block}
+.fb.ok{background:#eaf7f0;border:1px solid #bfe3cf;color:#155c37}
+.fb.bad{background:#fdeeed;border:1px solid #f3c6c2;color:#8c1d18}
+.fb .ans{font-weight:700}
+.words{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.w{background:#f4f7fa;border:1.5px solid var(--line);border-radius:8px;padding:4px 10px;cursor:pointer;font:inherit;color:inherit}
+.w:hover{border-color:#b9cfdd}
+.w.sel{background:#eaf3fb;border-color:var(--brand2)}
+.w.ok{background:#eaf7f0;border-color:var(--ok)}
+.w.bad{background:#fdeeed;border-color:var(--bad)}
+textarea,input[type=text]{width:100%;border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;font:inherit;color:inherit;background:#fbfdfe;resize:vertical}
+textarea:focus,input[type=text]:focus{outline:2px solid #bcd8ea;border-color:var(--brand2)}
+.btn{background:var(--brand2);color:#fff;border:0;border-radius:10px;padding:9px 18px;font:inherit;font-weight:600;cursor:pointer;margin-top:8px}
+.btn:hover{background:#0d3c63}
+.btn.ghost{background:#eef3f7;color:var(--brand2);border:1.5px solid var(--line)}
+.btn.small{padding:6px 12px;font-size:14px}
+.model{display:none;margin-top:10px;background:#f7f9fc;border:1px dashed #c8d6e2;border-radius:10px;padding:12px 14px}
+.model.show{display:block}
+.model h4{margin:0 0 6px;font-size:15px;color:var(--brand2)}
+.model p{margin:0;font-size:15.5px}
+.selfmark{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.selfmark .btn{background:#eef3f7;color:var(--ink);border:1.5px solid var(--line);margin:0}
+.selfmark .btn.on{background:var(--brand2);color:#fff;border-color:var(--brand2)}
+.res{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px;margin:24px 0}
+.res h2{margin:0 0 12px;color:var(--brand2)}
+.score{display:flex;gap:14px;flex-wrap:wrap;margin:10px 0}
+.score div{flex:1;min-width:150px;background:#f6f9fb;border:1px solid var(--line);border-radius:12px;padding:12px}
+.score b{display:block;font-size:24px;color:var(--brand2)}
+.score span{font-size:13px;color:var(--muted)}
+footer{margin-top:26px;font-size:12.5px;color:var(--muted);text-align:center;line-height:1.8}
+@media (max-width:520px){header.top h1{font-size:21px}body{font-size:16px}}
+</style></head><body>
+<header class="top">
+<div class="kicker">اللغة العربية · الصف الثالث الإعدادي</div>
+<h1>صيغ المبالغة · درس تفاعلي</h1>
+<div class="sub">الوحدة الثانية «نحو تفكير سليم» · القواعد النحوية (صيغ المبالغة)</div>
+<div class="src">المصدر: كتاب اللغة العربية، الصف الثالث الإعدادي، الفصل الدراسي الأول ٢٠٢٦/٢٠٢٧، وزارة التربية والتعليم، القواعد النحوية (صيغ المبالغة) ص٧٠، والأنشطة ص٧٠–٧١.</div>
+</header>
+<div class="bar"><div class="track"><div class="fill" id="fill"></div></div>
+<span>تم: <b id="pcount">0 / 0</b></span><span>·</span><span>تلقائي: <b id="pscore">0 / 0</b></span></div>
+<div class="wrap">
+<div class="intro"><h2>الدرس ده بيغطي إيه</h2><ul><li><b>الأمثلة زي ما هي في الكتاب (ص٧٠)</b>، وتحليلها «ألاحظ»، والقاعدة «أستنتج» بنصّها.</li><li><b>١٢ بندًا تُصحَّح تلقائيًا</b>: من أمثلة الكتاب وأوزانه الخمسة، ومن أنشطة ص٧٠–٧١.</li><li><b>٤ أسئلة مقالية</b> من أنشطة الكتاب ص٧٠–٧١: تكتب إجابتك الأول، وبعدين تفتح الإجابة النموذجية وتقيّم نفسك.</li></ul><div class="note">مفيش سؤال ولا إجابة هنا من بره الكتاب. الإجابات النموذجية للأسئلة المقالية مكتوبة من قواعد ص٧٠ بصياغتي، ومش من مفتاح إجابات رسمي (مفيش مفتاح في كتاب الطالب)، فلو المعلّم عنده صياغة تانية، صياغته هي المرجع.</div><div class="note">ممكن يختلف من مدرسة لمدرسة: بعض المدارس تطلب من الطالب ذكر الفعل مع الوزن في كل بند، وبعضها يكتفي بالوزن؛ راجع توجيه المدرسة قبل الاستخدام في الفصل.</div></div>
+<div id="lesson"></div>
+<footer>الدرس مبني على كتاب الوزارة: اللغة العربية · الصف الثالث الإعدادي · الترم الأول ٢٠٢٦/٢٠٢٧، ص٧٠–٧١.<br>الإجابات النموذجية للأسئلة المقالية صياغة تعليمية من قواعد الكتاب ص٧٠، لأن كتاب الطالب ليس فيه مفتاح إجابات.</footer>
+</div>
+<script>window.LESSON = {"blocks": [{"type": "teach", "title": "الأمثلة كما هي في الكتاب (ص٧٠)", "html": "<p><b>المجموعة (١)</b></p><ul><li>الشائعاتُ <b>هدّامةٌ</b> صرحَ الوطن.</li><li>الكتابُ <b>مِعوانٌ</b> لقارئه على معرفة الحقيقة.</li><li>المؤمنُ <b>شكورٌ</b> لنعم ربّه.</li></ul><p><b>المجموعة (٢)</b></p><ul><li>كن <b>عليمًا</b> بما تقدّم عليه.</li><li>صاحبُ العقل الراجح <b>حذِرُ</b> التسرّع.</li></ul>"}, {"type": "teach", "title": "ألاحظ (ص٧٠)", "html": "<p>الكلماتُ الملوَّنة أسماءٌ مأخوذة من أفعال <b>ثلاثية متعدية غالبًا</b>، فـ(<b>هدّامة</b>) من (هدّم)، و(<b>حذِر</b>) من (حذِر)؛ أما (<b>مِعوان</b>) فإنها من (أعان)، وهو <b>غير ثلاثي وهذا قليل</b>، وكلها جاءت للدلالة على <b>كثرة حدوث الفعل</b>؛ فهي <b>صيغ مبالغة</b>.</p>"}, {"type": "teach", "title": "أستنتج: القاعدة بنصّ الكتاب (ص٧٠)", "html": "<ul><li><b>صيغ المبالغة:</b> أسماء مشتقة من الفعل المبني للمعلوم على أوزان مُعيَّنة؛ للدلالة على المبالغة في الصفة، وبيان الزيادة فيها.</li><li>لها أوزان <b>خمسة مشهورة</b>، وهي: (<b>فَعّال، ومِفعال، وفَعُول، وفَعِيل، وفَعِل</b>).</li><li>تُشتق <b>غالبًا</b> من الأفعال الثلاثية المتعدية، و<b>نادرًا</b> ما تُشتق من الأفعال الرباعية، مثل: مِعوان من أعان.</li><li>تُذكَّر وتُؤنَّث، وتُثنَّى، وتُجمَع.</li><li>تُعرَب حسب موقعها في الجملة.</li></ul>"}, {"type": "teach", "title": "الأوزان الخمسة في أمثلة الكتاب وأنشطته (ص٧٠–٧١)", "html": "<table><tr><th>الوزن</th><th>أمثلة من الكتاب</th><th>الفعل</th></tr><tr><td>فَعّال</td><td>هدّامة، نقّاد، بحّاث، العلّام، كتّام، فتّاحة، ظلّام، شكّاء، بنّاء، منّاع</td><td>هدّم، نقد، بحث، عَلِمَ، كتم، فتح، ظلم، شكا، بنى، منع</td></tr><tr><td>مِفعال</td><td>مِعوان، مضياع، مِقدام، مِعطاء</td><td>أعان، أضاع، قَدِمَ، أعطى</td></tr><tr><td>فَعُول</td><td>شكور، نصوح، وصول، قؤول</td><td>شكر، نصح، وصل، قال</td></tr><tr><td>فَعِيل</td><td>عليم، بشير</td><td>عَلِمَ، بشّر</td></tr><tr><td>فَعِل</td><td>حذِر</td><td>حذِر</td></tr></table><p>الأمثلة كلها من ص٧٠–٧١. وخد بالك: (مِعوان) من (أعان) و(بشير) من (بشّر) من غير الثلاثي، والكتاب يذكر أن هذا <b>قليل</b>.</p>"}, {"type": "quiz", "badge": "تدريب", "title": "تدريب (١): ١٢ بندًا تُصحَّح تلقائيًا", "note": "البنود من أمثلة الكتاب وأوزانه ص٧٠، ومن أنشطة (٢) و(٦) و(٧) ص٧١.", "items": [{"id": 1, "type": "mcq", "tag": "ص٧٠", "prompt": "صيغ المبالغة أسماء مشتقة من الفعل المبني للمعلوم، تدل على:", "options": ["المبالغة في الصفة وبيان الزيادة فيها", "من وقع عليه الفعل", "زمن وقوع الفعل", "الفعل نفسه لا غيره"], "correct": 0, "explain": "ص٧٠: «للدلالة على المبالغة في الصفة، وبيان الزيادة فيها»."}, {"id": 2, "type": "mcq", "tag": "ص٧٠", "prompt": "أوزان صيغ المبالغة الخمسة المشهورة هي:", "options": ["فَعّال، مِفعال، فَعُول، فَعِيل، فَعِل", "فاعل، مفعول، فَعّال، مِفعال، فَعُول", "فَعَل، فَعِل، فَعُل، فُعُل، فِعَل", "مِفعال، مِفعَل، مِفعِيل، فَعُول، فَعِيل"], "correct": 0, "explain": "ص٧٠: «لها أوزان خمسة مشهورة، وهي: فَعّال، ومِفعال، وفَعُول، وفَعِيل، وفَعِل»."}, {"id": 3, "type": "text", "tag": "ص٧٠", "prompt": "«الشائعاتُ هدّامةٌ صرحَ الوطن» — ما فعل صيغة المبالغة «هدّامة»؟ اكتب الفعل وحده.", "accepted": ["هدم", "هدّم", "هدَّم"], "explain": "ص٧٠: (هدّامة) من (هدّم)، على وزن فَعّالة."}, {"id": 4, "type": "mcq", "tag": "ص٧٠", "prompt": "«الكتابُ مِعوانٌ لقارئه على معرفة الحقيقة» — صيغة المبالغة «مِعوان» مشتقة من الفعل:", "options": ["أعانَ", "عانَ", "استعانَ", "عوّنَ"], "correct": 0, "explain": "ص٧٠: (مِعوان) من (أعان)، وهو فعل غير ثلاثي، والكتاب يذكر أن اشتقاق صيغة المبالغة من غير الثلاثي قليل."}, {"id": 5, "type": "mcq", "tag": "ص٧٠", "prompt": "وزن «مِعوان»:", "options": ["مِفعال", "فَعّال", "فَعُول", "فَعِيل"], "correct": 0, "explain": "مِعين ← مِعوان على وزن مِفعال، وهو أحد الأوزان الخمسة في ص٧٠."}, {"id": 6, "type": "mcq", "tag": "ص٧٠", "prompt": "وزن «شكور» في «المؤمنُ شكورٌ لنعم ربّه»:", "options": ["فَعُول", "فَعِيل", "فَعِل", "مِفعال"], "correct": 0, "explain": "شكور من (شكر)، على وزن فَعُول."}, {"id": 7, "type": "mcq", "tag": "ص٧٠", "prompt": "وزن «حذِر» في «صاحبُ العقل الراجح حذِرُ التسرّع»:", "options": ["فَعِل", "فَعُول", "فَعّال", "مِفعال"], "correct": 0, "explain": "حذِر على وزن فَعِل، وهو الوزن الخامس من الأوزان الخمسة."}, {"id": 8, "type": "clickword", "tag": "ص٧٠", "prompt": "حدِّد كل صيغة مبالغة في الكلمات الآتية، ثم اضغط «تحقق»:", "words": ["عليم", "عالم", "مِعوان", "كاتب", "كتّاب", "مضياع"], "correct": [0, 2, 4, 5], "explain": "(عليم) على وزن فَعِيل، و(مِعوان) و(مضياع) على وزن مِفعال، و(كتّاب) على وزن فَعّال؛ كلها صيغ مبالغة. أما (عالم) و(كاتب) فأسماء فاعل."}, {"id": 9, "type": "mcq", "tag": "نشاط ٢ ص٧١", "prompt": "صيغة المبالغة من الفعل «كَتَم» ووزنها:", "options": ["كتّام على وزن فَعّال", "كاتم على وزن فاعل", "مكتوم على وزن مفعول", "كاتِم على وزن فَعِل"], "correct": 0, "explain": "نشاط (٢) ص٧١: يُطلب تحويل الفعل إلى صيغة مبالغة وبيان وزنها، و(كتّام) على وزن فَعّال."}, {"id": 10, "type": "mcq", "tag": "نشاط ٧ ص٧١", "prompt": "«الناجحُ ... لا هدّام» — صيغة المبالغة من الفعل «بنى»:", "options": ["بَنّاء", "بَنّاي", "بَانٍ", "مَبْنِيّ"], "correct": 0, "explain": "نشاط (٧) ص٧١: (بنّاء) على وزن فَعّال، و(بانٍ) اسم فاعل، و(مبني) اسم مفعول."}, {"id": 11, "type": "mcq", "tag": "نشاط ٧ ص٧١", "prompt": "صيغة المبالغة من الفعل «شكا»:", "options": ["شكّاء", "شاكٍ", "مشكوّ", "مشكيّ"], "correct": 0, "explain": "نشاط (٧) ص٧١: (شكّاء) على وزن فَعّال، و(شاكٍ) اسم فاعل."}, {"id": 12, "type": "text", "tag": "نشاط ٦ ص٧١", "prompt": "«الغنيُّ ... للفقير صدقة» — صوِّب الخطأ: ضع صيغة مبالغة مشتقة من الفعل «أعطى» مكان (مِفضال).", "accepted": ["معطاء", "مِعطاء", "الغني معطاء للفقير صدقة"], "explain": "نشاط (٦) ص٧١: صيغة المبالغة من (أعطى) هي (مِعطاء) على وزن مِفعال، فتصير الجملة: الغنيُّ مِعطاءٌ للفقير صدقة."}]}, {"type": "quiz", "badge": "تقييم ذاتي", "title": "تدريب (٢): أسئلة الكتاب المقالية (٤ أسئلة)", "note": "دي أنشطة الكتاب نفسها ص٧٠–٧١. اكتب إجابتك الأول، وبعدين افتح الإجابة النموذجية وقيّم نفسك.", "items": [{"id": 101, "type": "open", "tag": "نشاط ١ ص٧٠", "prompt": "ضع خطًّا تحت صيغة المبالغة في الجمل الآتية، واذكر فعلها ووزنها: ١) كن نقّادًا للفكر لا للبشر. ٢) الناجح حذِر من الأوهام والخرافات. ٣) مضياع الفرص كثير الندم. ٤) القارئ المتميّز بحّاث عن الحقيقة. ٥) كن نصوحًا للجميع. ٦) العلّام بقضايا أمّته أنزه كبير في الرأي. ٧) القارئ وصول إلى هدفه. ٨) التعليم الجيّد بشير بالتقدّم.", "modelHtml": "<table><tr><th>الجملة</th><th>صيغة المبالغة</th><th>فعلها</th><th>الوزن</th></tr><tr><td>١</td><td>نقّادًا</td><td>نقد</td><td>فَعّال</td></tr><tr><td>٢</td><td>حذِر</td><td>حذِر</td><td>فَعِل</td></tr><tr><td>٣</td><td>مضياع</td><td>أضاع</td><td>مِفعال</td></tr><tr><td>٤</td><td>بحّاث</td><td>بحث</td><td>فَعّال</td></tr><tr><td>٥</td><td>نصوحًا</td><td>نصح</td><td>فَعُول</td></tr><tr><td>٦</td><td>العلّام</td><td>عَلِمَ</td><td>فَعّال</td></tr><tr><td>٧</td><td>وصول</td><td>وصل</td><td>فَعُول</td></tr><tr><td>٨</td><td>بشير</td><td>بشّر</td><td>فَعِيل</td></tr></table><p>الإجابة دي صياغتي من قواعد ص٧٠، ومفيش مفتاح في كتاب الطالب، فقارنها مع تصحيح المعلّم. وخد بالك: (مضياع) و(بشير) من فعل غير ثلاثي، والكتاب يذكر أن ده قليل.</p>"}, {"id": 102, "type": "open", "tag": "نشاط ٣ ص٧١", "prompt": "حوِّل الفعل في الجمل الآتية إلى صيغة مبالغة، وأغيِّر ما يلزم: ١) تُعطي القراءةُ القارئ عُمرًا جديدًا. ٢) تفتح الشائعات أبوابًا للفتنة. ٣) التعليم الجيّد يهبُ العقل حرّية.", "modelHtml": "<p>١) القراءةُ <b>مِعطاءٌ</b> القارئَ عُمرًا جديدًا. (مِفعال من أعطى)</p><p>٢) الشائعاتُ <b>فتّاحةٌ</b> أبوابًا للفتنة. (فَعّالة من فتح)</p><p>٣) التعليمُ الجيّد <b>وهّابٌ</b> العقلَ حرّية. (فَعّال من وهب)</p>"}, {"id": 103, "type": "open", "tag": "نشاط ٤ و٦ ص٧١", "prompt": "حوِّل اسم الفاعل إلى صيغة مبالغة: ١) ضلال الفكر مُضيع للمجتمعات. ٢) التثبّت من الخبر مانع لانتشار الشائعات. ثم من نشاط (٦): ٣) صُغ من الفعل «قال» صيغة مبالغة. ٤) ضع مكان اسم الفاعل «ظالم» صيغة مبالغة.", "modelHtml": "<p>١) ضلالُ الفكر <b>مضياعٌ</b> للمجتمعات. (مِفعال)</p><p>٢) التثبّتُ من الخبر <b>منّاعٌ</b> لانتشار الشائعات. (فَعّال)</p><p>٣) من (قال): <b>قوّال</b> (فَعّال)، ومثلها <b>قؤول</b> (فَعُول).</p><p>٤) المُنساقُ وراء أفكار الآخرين <b>ظلّامٌ</b> لنفسه. (فَعّال)</p>"}, {"id": 104, "type": "self", "tag": "نشاط ٥ ص٧١", "prompt": "مثِّل في جملة بالمطلوب: ١) صيغة مبالغة على وزن «فَعِل». ٢) صيغة مبالغة من فعل غير ثلاثي. ٣) صيغة مبالغة على وزن مِفعال من فعل ناقص.", "modelTitle": "معايير التصحيح وأمثلة نموذجية", "modelHtml": "<ul><li><b>وزن فَعِل:</b> «الطالبُ <b>حذِرٌ</b> في تعامله مع الغرباء».</li><li><b>من فعل غير ثلاثي:</b> «المعلّمُ <b>مِعوانٌ</b> لتلاميذه» (من أعان).</li><li><b>مِفعال من فعل ناقص:</b> «الأبُ <b>مِعطاءٌ</b> لأبنائه» (من أعطى، وهو ناقص معتل اللام).</li></ul><p>المعيار: كل جملة مفيدة، وفيها صيغة المبالغة على الوزن المطلوب، والفعل غير الثلاثي أو الناقص مطابق للشرط.</p>"}]}, {"type": "teach", "title": "ملخص الدرس (ص٧٠)", "html": "<ul><li>صيغ المبالغة أسماء مشتقة من الفعل <b>المبني للمعلوم</b>، تدل على <b>المبالغة في الصفة وزيادتها</b>.</li><li>أوزانها الخمسة: <b>فَعّال، مِفعال، فَعُول، فَعِيل، فَعِل</b>.</li><li>تُشتق غالبًا من الثلاثي المتعدي، ونادرًا من الرباعي (مِعوان من أعان، بشير من بشّر).</li><li>تُذكَّر وتُؤنَّث وتُثنَّى وتُجمَع، وتُعرَب حسب موقعها في الجملة.</li><li>فرِّق بينها وبين اسم الفاعل: (كاتب) اسم فاعل، و(كتّاب) صيغة مبالغة؛ و(شاكٍ) اسم فاعل، و(شكّاء) صيغة مبالغة.</li></ul>"}]};</script>
+<script>(function(){
+  var L=window.LESSON, state={ans:{},total:0,autoMax:0,selfMax:0};
+  var wrap=document.getElementById('lesson');
+  function el(tag,cls,html){var e=document.createElement(tag);if(cls)e.className=cls;if(html!=null)e.innerHTML=html;return e;}
+  function ar(n){return String(n).replace(/\d/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[d];});}
+  function norm(s){
+    return (s||'').replace(/[\u064B-\u0652\u0670\u0640]/g,'')
+      .replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه')
+      .replace(/[.,،؛:!?؟"'\u060C\u061B\u061F()\-–—]/g,' ')
+      .replace(/\s+/g,' ').trim();
+  }
+  function pct(){var d=Object.keys(state.ans).length;return state.total?Math.round(d/state.total*100):0;}
+  function scoreAuto(){var s=0;for(var k in state.ans){if(state.ans[k].auto)s+=state.ans[k].pts;}return s;}
+  function scoreSelf(){var s=0;for(var k in state.ans){if(!state.ans[k].auto)s+=state.ans[k].pts;}return s;}
+  function bump(){
+    document.getElementById('fill').style.width=pct()+'%';
+    document.getElementById('pcount').textContent=ar(Object.keys(state.ans).length)+' من '+ar(state.total);
+    document.getElementById('pscore').textContent=ar(scoreAuto())+' من '+ar(state.autoMax);
+    if(Object.keys(state.ans).length===state.total) showResult();
+  }
+  function setAns(id,obj){state.ans[id]=obj;bump();}
+  var resBox=null;
+  function showResult(){
+    if(resBox) resBox.parentNode.removeChild(resBox);
+    resBox=el('div','res');
+    var a=scoreAuto(),sf=scoreSelf(),tot=a+sf,max=state.autoMax+state.selfMax;
+    var p=Math.round(tot/max*100);
+    var msg = p>=85?'ممتاز، المادة مستقرة عندك.':p>=70?'جيد، راجع الأسئلة اللي خسرت فيها درجات.':p>=50?'مقبول، محتاج مراجعة على الأجزاء اللي وقعت فيها.':'راجع الدرس تاني قبل ما تعيد.';
+    resBox.innerHTML='<h2>النتيجة</h2><div class="score">'+
+      '<div><b>'+ar(a)+' من '+ar(state.autoMax)+'</b><span>الأسئلة المصححة تلقائيًا</span></div>'+
+      '<div><b>'+ar(sf)+' من '+ar(state.selfMax)+'</b><span>الأسئلة اللي قيّمت نفسك فيها</span></div>'+
+      '<div><b>'+ar(tot)+' من '+ar(max)+'</b><span>الإجمالي ('+p+'%)</span></div></div>'+
+      '<p>'+msg+'</p>';
+    var b=el('button','btn ghost','أعد المحاولة من الأول');
+    b.onclick=function(){location.reload();};
+    resBox.appendChild(b);
+    var foot=document.querySelector('footer'); if(foot&&foot.parentNode){foot.parentNode.insertBefore(resBox,foot);}else{document.body.appendChild(resBox);}
+    resBox.scrollIntoView({behavior:'smooth',block:'start'});
+  }
+  function qCard(it,idx){
+    var c=el('div','q');c.id='q'+it.id;
+    var head=el('div','head');
+    head.appendChild(el('span','num',String(idx)));
+    var kind=it.type==='mcq'?'اختيار من متعدد':it.type==='clickword'?'حدد الكلمة':it.type==='text'?'إجابة قصيرة':(it.type==='self'?'إنتاج، تقييم ذاتي':'مقالي، تقييم ذاتي');
+    head.appendChild(el('span','chip '+(it.type==='mcq'?'mcq':(it.type==='open'||it.type==='self'?'open':'act')),kind));
+    if(it.tag) head.appendChild(el('span','tag',it.tag));
+    c.appendChild(head);
+    if(it.prompt) c.appendChild(el('div','txt',it.prompt));
+    var fb=el('div','fb');
+    if(it.type==='mcq'){
+      var box=el('div','opts');
+      it.options.forEach(function(o,i){
+        var b=el('button','opt','<span class="ltr">'+'أبجد'[i]+'</span><span>'+o+'</span>');
+        b.type='button';
+        b.onclick=function(){
+          if(c.dataset.done)return;
+          c.dataset.done='1';
+          Array.prototype.forEach.call(box.children,function(x,j){
+            x.disabled=true;
+            if(j===it.correct)x.classList.add('ok');
+            if(j===i&&i!==it.correct)x.classList.add('bad');
+          });
+          var ok=i===it.correct;
+          fb.className='fb show '+(ok?'ok':'bad');
+          fb.innerHTML=(ok?'<b>صح.</b> ':'<b>غلط.</b> ') + '<span class="ans">الإجابة الصحيحة: ' + 'أبجد'[it.correct] + ') ' + it.options[it.correct] + '</span>' + (it.explain?'<br>'+it.explain:'');
+          setAns(it.id,{auto:true,pts:ok?1:0});
+        };
+        box.appendChild(b);
+      });
+      c.appendChild(box);
+    }
+    if(it.type==='clickword'){
+      var wbox=el('div','words');
+      it.words.forEach(function(w,i){
+        var b=el('button','w',w);b.type='button';
+        b.onclick=function(){ if(c.dataset.done)return; b.classList.toggle('sel'); };
+        wbox.appendChild(b);
+      });
+      c.appendChild(wbox);
+      var chk=el('button','btn small','تحقق');
+      chk.onclick=function(){
+        if(c.dataset.done)return;
+        var picked=[];Array.prototype.forEach.call(wbox.children,function(b,i){if(b.classList.contains('sel'))picked.push(i);});
+        var want=it.correct.slice().sort(function(a,b){return a-b;});
+        var ok=picked.length===want.length&&picked.every(function(v,i){return v===want[i];});
+        c.dataset.done='1';
+        Array.prototype.forEach.call(wbox.children,function(b,i){
+          b.classList.remove('sel');
+          if(it.correct.indexOf(i)>-1)b.classList.add('ok');
+          else if(picked.indexOf(i)>-1)b.classList.add('bad');
+        });
+        chk.style.display='none';
+        fb.className='fb show '+(ok?'ok':'bad');
+        fb.innerHTML=(ok?'<b>صح.</b> ':'<b>مش مظبوط.</b> ')+(it.explain||'');
+        setAns(it.id,{auto:true,pts:ok?1:0});
+      };
+      c.appendChild(chk);
+    }
+    if(it.type==='text'){
+      var inp=document.createElement('input');inp.type='text';inp.placeholder='اكتب إجابتك هنا';inp.dir='rtl';
+      c.appendChild(inp);
+      var chk2=el('button','btn small','تحقق');
+      chk2.onclick=function(){
+        if(c.dataset.done)return;
+        var v=norm(inp.value);
+        var ok=it.accepted.some(function(a){return norm(a)===v;});
+        c.dataset.done='1';inp.disabled=true;chk2.style.display='none';
+        fb.className='fb show '+(ok?'ok':'bad');
+        fb.innerHTML=(ok?'<b>صح.</b> ':'<b>مش دقيق.</b> ')+'<span class="ans">الصيغة المطلوبة: '+it.accepted[0]+'</span>'+(it.explain?'<br>'+it.explain:'');
+        setAns(it.id,{auto:true,pts:ok?1:0});
+      };
+      c.appendChild(chk2);
+    }
+    if(it.type==='open'||it.type==='self'){
+      var ta=document.createElement('textarea');ta.rows=3;ta.placeholder='اكتب إجابتك الأول، وبعدين قارنها بالإجابة النموذجية';ta.dir='rtl';
+      c.appendChild(ta);
+      var rev=el('button','btn small','اعرض '+(it.type==='self'?'المعايير':'الإجابة النموذجية'));
+      var model=el('div','model');
+      model.innerHTML='<h4>'+(it.modelTitle||(it.type==='self'?'معايير التصحيح':'الإجابة النموذجية'))+'</h4>'+(it.modelHtml||('<p>'+it.model+'</p>'));
+      rev.onclick=function(){ model.classList.add('show'); rev.style.display='none'; sm.style.display='flex'; };
+      c.appendChild(rev);
+      var sm=el('div','selfmark');sm.style.display='none';
+      [['كاملة',1],['ناقصة',0.5],['لم أحقق',0]].forEach(function(pair){
+        var b=el('button','btn small',pair[0]);b.type='button';
+        b.onclick=function(){
+          Array.prototype.forEach.call(sm.children,function(x){x.classList.remove('on');});
+          b.classList.add('on');
+          setAns(it.id,{auto:false,pts:pair[1]});
+        };
+        sm.appendChild(b);
+      });
+      c.appendChild(model);c.appendChild(sm);
+    }
+    if(fb.className==='fb') c.appendChild(fb); else c.appendChild(fb);
+    return c;
+  }
+  var n=0;
+  L.blocks.forEach(function(blk){
+    if(blk.type==='teach'){
+      var s=el('div','teach',blk.html);
+      if(blk.title) wrap.appendChild(el('div','sec','<span class="n">شرح</span><h2>'+blk.title+'</h2>'));
+      wrap.appendChild(s);
+    } else {
+      wrap.appendChild(el('div','sec','<span class="n">'+(blk.badge||'تدريب')+'</span><h2>'+blk.title+'</h2>'));
+      if(blk.note) wrap.appendChild(el('div','note',blk.note));
+      blk.items.forEach(function(it){
+        n++;
+        var card=qCard(it,n);
+        if(blk.image){ var mb=el('div','mapbox','<img alt="خريطة النموذج" src="data:image/png;base64,'+blk.image+'">'); card.insertBefore(mb,card.children[1]); blk.image=null; }
+        wrap.appendChild(card);
+        state.total++;
+        if(it.type==='open'||it.type==='self') state.selfMax++; else state.autoMax++;
+      });
+    }
+  });
+  var tc=document.getElementById('totalcount'); if(tc) tc.textContent=ar(state.total);
+  bump();
+})();
+</script>
+</body></html>
