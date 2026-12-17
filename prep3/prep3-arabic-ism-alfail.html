@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>اللغة العربية — اسم الفاعل · درس تفاعلي</title>
+<style>:root{--ink:#12212e;--muted:#5b7080;--line:#dfe7ee;--bg:#eef3f7;--card:#fff;--brand:#0f6f6c;--brand2:#124b7a;--ok:#1a7f4b;--bad:#b3261e;--warn:#a5620a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI",Tahoma,"Noto Kufi Arabic",Arial,sans-serif;line-height:1.85;font-size:17px}
+.wrap{max-width:820px;margin:0 auto;padding:0 14px 90px}
+header.top{background:linear-gradient(135deg,var(--brand2),var(--brand));color:#fff;padding:26px 18px 22px;border-radius:0 0 22px 22px;box-shadow:0 6px 18px rgba(18,75,122,.18)}
+header.top .kicker{font-size:13px;opacity:.85;letter-spacing:.3px}
+header.top h1{margin:6px 0 4px;font-size:26px;line-height:1.4}
+header.top .sub{font-size:14px;opacity:.92}
+.src{margin-top:12px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);border-radius:10px;padding:8px 12px;font-size:13px}
+.bar{position:sticky;top:0;z-index:9;background:#fff;border-bottom:1px solid var(--line);padding:8px 14px;display:flex;gap:10px;align-items:center;font-size:14px;box-shadow:0 2px 8px rgba(0,0,0,.04)}
+.bar .track{flex:1;height:9px;background:#e3eaf1;border:1px solid #d3dee8;border-radius:99px;overflow:hidden}
+.bar .fill{height:100%;width:0;background:linear-gradient(90deg,var(--brand),var(--brand2));transition:width .3s}
+.bar b{font-variant-numeric:tabular-nums}
+.intro{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:16px 0}
+.intro h2{margin:0 0 8px;font-size:18px}
+.intro ul{margin:8px 0 0;padding-inline-start:20px}
+.intro li{margin:4px 0}
+.sec{margin:26px 0 10px;display:flex;align-items:center;gap:10px}
+.sec h2{margin:0;font-size:20px;color:var(--brand2)}
+.sec .n{background:var(--brand2);color:#fff;border-radius:10px;padding:2px 10px;font-size:14px}
+.teach{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:10px 0}
+.teach h3{margin:14px 0 6px;font-size:17px;color:var(--brand)}
+.teach h3:first-child{margin-top:0}
+.teach ul{margin:6px 0;padding-inline-start:22px}
+.teach li{margin:3px 0}
+.note{background:#fff8e6;border:1px solid #f0dfae;border-radius:10px;padding:8px 12px;font-size:14px;color:#6b4b06;margin:10px 0}
+.q{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:12px 0}
+.q .head{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:6px}
+.q .num{background:#eaf2f6;color:var(--brand2);font-weight:700;border-radius:8px;padding:1px 9px;font-size:14px}
+.chip{font-size:12px;border-radius:99px;padding:1px 9px;border:1px solid var(--line);color:var(--muted)}
+.chip.mcq{background:#e8f3ff;border-color:#c3dcf7;color:#15527f}
+.chip.open{background:#f4ecff;border-color:#ddc9f7;color:#5b2b93}
+.chip.act{background:#e9f7ef;border-color:#c4e6d3;color:#1a7f4b}
+.tag{font-size:12px;color:var(--muted);background:#f2f5f8;border-radius:99px;padding:1px 9px}
+.q .txt{font-weight:600;margin:4px 0 10px}
+.mapbox{background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px;text-align:center}
+.mapbox img{max-width:100%;height:auto;border-radius:8px}
+.opts{display:grid;gap:8px}
+.opt{display:flex;gap:10px;align-items:flex-start;background:#f8fafc;border:1.5px solid var(--line);border-radius:10px;padding:9px 12px;cursor:pointer;text-align:start;font:inherit;color:inherit;transition:.15s}
+.opt:hover{border-color:#b9cfdd;background:#f2f8fb}
+.opt .ltr{font-weight:700;color:var(--brand2);min-width:18px}
+.opt.sel{border-color:var(--brand2);background:#eaf3fb}
+.opt.ok{border-color:var(--ok);background:#eaf7f0}
+.opt.bad{border-color:var(--bad);background:#fdeeed}
+.opt[disabled]{cursor:default;opacity:1}
+.fb{margin-top:10px;border-radius:10px;padding:10px 12px;font-size:15px;display:none}
+.fb.show{display:block}
+.fb.ok{background:#eaf7f0;border:1px solid #bfe3cf;color:#155c37}
+.fb.bad{background:#fdeeed;border:1px solid #f3c6c2;color:#8c1d18}
+.fb .ans{font-weight:700}
+.words{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.w{background:#f4f7fa;border:1.5px solid var(--line);border-radius:8px;padding:4px 10px;cursor:pointer;font:inherit;color:inherit}
+.w:hover{border-color:#b9cfdd}
+.w.sel{background:#eaf3fb;border-color:var(--brand2)}
+.w.ok{background:#eaf7f0;border-color:var(--ok)}
+.w.bad{background:#fdeeed;border-color:var(--bad)}
+textarea,input[type=text]{width:100%;border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;font:inherit;color:inherit;background:#fbfdfe;resize:vertical}
+textarea:focus,input[type=text]:focus{outline:2px solid #bcd8ea;border-color:var(--brand2)}
+.btn{background:var(--brand2);color:#fff;border:0;border-radius:10px;padding:9px 18px;font:inherit;font-weight:600;cursor:pointer;margin-top:8px}
+.btn:hover{background:#0d3c63}
+.btn.ghost{background:#eef3f7;color:var(--brand2);border:1.5px solid var(--line)}
+.btn.small{padding:6px 12px;font-size:14px}
+.model{display:none;margin-top:10px;background:#f7f9fc;border:1px dashed #c8d6e2;border-radius:10px;padding:12px 14px}
+.model.show{display:block}
+.model h4{margin:0 0 6px;font-size:15px;color:var(--brand2)}
+.model p{margin:0;font-size:15.5px}
+.selfmark{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.selfmark .btn{background:#eef3f7;color:var(--ink);border:1.5px solid var(--line);margin:0}
+.selfmark .btn.on{background:var(--brand2);color:#fff;border-color:var(--brand2)}
+.res{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px;margin:24px 0}
+.res h2{margin:0 0 12px;color:var(--brand2)}
+.score{display:flex;gap:14px;flex-wrap:wrap;margin:10px 0}
+.score div{flex:1;min-width:150px;background:#f6f9fb;border:1px solid var(--line);border-radius:12px;padding:12px}
+.score b{display:block;font-size:24px;color:var(--brand2)}
+.score span{font-size:13px;color:var(--muted)}
+footer{margin-top:26px;font-size:12.5px;color:var(--muted);text-align:center;line-height:1.8}
+@media (max-width:520px){header.top h1{font-size:21px}body{font-size:16px}}
+</style></head><body>
+<header class="top">
+<div class="kicker">اللغة العربية · الصف الثالث الإعدادي</div>
+<h1>اسم الفاعل · درس تفاعلي</h1>
+<div class="sub">الوحدة الأولى «قيم تحمي شبابنا» · الدرس الثاني: نص قراءة «أغلى من الذهب» · القواعد النحوية</div>
+<div class="src">المصدر: كتاب اللغة العربية، الصف الثالث الإعدادي، الفصل الدراسي الأول ٢٠٢٦/٢٠٢٧، وزارة التربية والتعليم، القواعد النحوية (اسم الفاعل) ص٢٧، والأنشطة ص٢٨.</div>
+</header>
+<div class="bar"><div class="track"><div class="fill" id="fill"></div></div>
+<span>تم: <b id="pcount">0 / 0</b></span><span>·</span><span>تلقائي: <b id="pscore">0 / 0</b></span></div>
+<div class="wrap">
+<div class="intro">
+<h2>الدرس ده بيغطي إيه</h2>
+<ul>
+<li>أمثلة الدرس زي ما هي في الكتاب، وتحليلها، والقاعدة المستنتجة.</li>
+<li>خمسة أنشطة الكتاب نفسها (ص٢٨) بشكل تفاعلي: ١٦ بندًا تُصحَّح تلقائيًا، و٣ أنشطة إنتاج تُقيَّم ذاتيًا بمعايير.</li>
+<li>عدد البنود: <b id="totalcount">١٩</b>.</li>
+</ul>
+<div class="note">الدرس مبني على صفحتي الكتاب فقط (٢٧ و٢٨). أي إضافة شرح من بره الكتاب مش موجودة هنا.</div>
+</div>
+<div id="lesson"></div>
+<footer>الدرس مبني على كتاب الوزارة: اللغة العربية · الصف الثالث الإعدادي · الترم الأول ٢٠٢٦/٢٠٢٧، ص٢٧–٢٨.<br>الإعراب في نشاط (٥) يُصحَّح مع المعلّم لأنه يعتمد على موقع الكلمة في الجملة.</footer>
+</div>
+<script>window.LESSON = {"blocks": [{"type": "teach", "title": "الأمثلة", "html": "<h3>المجموعة (١)</h3><ul>\n<li>الوفيُّ <b>حافظٌ</b> العهد.</li>\n<li>الابنُ <b>بارٌّ</b> بوالديه.</li>\n<li><b>قائلُ</b> الحقِّ شجاعٌ.</li>\n<li>الأبُ <b>الراعي</b> أبناؤه محبوبٌ.</li></ul>\n<h3>المجموعة (٢)</h3><ul>\n<li><b>المُحسِن</b> إلى الفقراء أجره عظيم.</li>\n<li>إن تكن <b>مُتسامحًا</b> يُحبك الناس.</li>\n<li>العاقل <b>مُستجيبٌ</b> للنصيحة.</li>\n<li>الشابُّ <b>المتحلي</b> بالأخلاق الكريمة مقدَّر.</li></ul>"}, {"type": "teach", "title": "ألاحظ وأستنتج", "html": "<h3>ألاحظ</h3>\n<p>الكلمات الملوّنة أسماء مأخوذة من أفعال، فـ(حافظًا) من (حفظ)، و(بارًّا) من (برَّ)، وكلها جاءت لتدل على من قام بالفعل أو اتصف به؛ فهي <b>اسم فاعل</b>.</p>\n<ul>\n<li>في المجموعة (١): اسم الفاعل مشتق من فعل <b>ثلاثي</b>، فـ(حافظ) فعله (حفظ)، و(بار) فعله (برَّ)، و(قائل) فعله (قال)، و(الراعي) فعله (رعى)، وجاء على وزن <b>فاعل</b>.</li>\n<li>في المجموعة (٢): اسم الفاعل مشتق من فعل <b>غير ثلاثي</b>، فـ(المُحسِن) فعله (أحسن)، و(مُتسامحًا) فعله (تسامح)، و(مُستجيب) فعله (استجاب)، و(المتحلّي) فعله (تحلّى)، وجاء على وزن المضارع مع إبدال حرف المضارعة ميمًا مضمومة وكسر ما قبل الآخر، (يتحلّى ← المتحلّي).</li></ul>\n<h3>أستنتج</h3>\n<ul>\n<li><b>اسم الفاعل</b>: اسم مشتق من الفعل المبني للمعلوم؛ للدلالة على من قام بالفعل أو اتصف به.</li>\n<li>يُشتق اسم الفاعل من الفعل:<br>١. الثلاثي: على وزن <b>فاعل</b>.<br>٢. غير الثلاثي: يُصاغ بالإتيان بمضارعه، مع قلب حرف المضارعة ميمًا مضمومة وكسر ما قبل الآخر.</li>\n<li>يُعرب اسم الفاعل حسب موقعه في الجملة.</li>\n<li>اسم الفاعل يُذكَّر ويُؤنَّث، ويُثنَّى، ويُجمع.</li></ul>"}, {"type": "quiz", "title": "نشاط (١): حدد اسم الفاعل", "badge": "تدريب", "items": [{"id": "a101", "type": "clickword", "words": ["المؤمن", "صادق", "في", "قوله."], "correct": [1], "explain": "صادق: فعله (صدق) ثلاثي، ووزنه (فاعل).", "prompt": "اضغط على كل اسم فاعل في الجملة:"}, {"id": "a102", "type": "clickword", "words": ["كُن", "باذلًا", "للمعروف."], "correct": [1], "explain": "باذلًا: فعله (بذل) ثلاثي، ووزنه (فاعل).", "prompt": "اضغط على كل اسم فاعل في الجملة:"}, {"id": "a103", "type": "clickword", "words": ["المطيع", "لوالديه", "فائز."], "correct": [0, 2], "explain": "المطيع: فعله (أطاع) غير ثلاثي. وفائز: فعله (فاز) ثلاثي على وزن (فاعل).", "prompt": "اضغط على كل اسم فاعل في الجملة:"}, {"id": "a104", "type": "clickword", "words": ["أنا", "مستفيد", "من", "نصائح", "الكبار."], "correct": [1], "explain": "مستفيد: فعله (استفاد) غير ثلاثي، جاء على وزن المضارع مع إبدال حرف المضارعة ميمًا مضمومة وكسر ما قبل الآخر.", "prompt": "اضغط على كل اسم فاعل في الجملة:"}, {"id": "a105", "type": "clickword", "words": ["لا", "تكن", "عابسًا", "مسيئًا", "لغيرك."], "correct": [2, 3], "explain": "عابسًا: فعله (عبس) ثلاثي على وزن (فاعل). ومسيئًا: فعله (أساء) غير ثلاثي.", "prompt": "اضغط على كل اسم فاعل في الجملة:"}, {"id": "a106", "type": "clickword", "words": ["الراضي", "بما", "قسمه", "الله", "يعيش", "مطمئنًا."], "correct": [0, 5], "explain": "الراضي: فعله (رضي) ثلاثي على وزن (فاعل). ومطمئنًا: فعله (اطمأن) غير ثلاثي.", "prompt": "اضغط على كل اسم فاعل في الجملة:"}, {"id": "a107", "type": "clickword", "words": ["الفطن", "متعلّم", "من", "أخطائه."], "correct": [1], "explain": "متعلّم: فعله (تعلّم) غير ثلاثي.", "prompt": "اضغط على كل اسم فاعل في الجملة:"}]}, {"type": "quiz", "title": "نشاط (٢): اختر الإجابة الصحيحة", "badge": "تدريب", "items": [{"id": "a201", "type": "mcq", "prompt": "«المنافسة الشريفة سلوك محمود يُبرز كل محافظ على القيم». اسم الفاعل هو:", "options": ["المنافسة", "الشريفة", "محمود", "محافظ"], "correct": 3, "explain": "محافظ: فعله (حفظ) ثلاثي على وزن (فاعل)."}, {"id": "a202", "type": "mcq", "prompt": "«أنت ......... يدك بالخير». اسم الفاعل من الفعل (مدّ):", "options": ["مادّ", "مائد", "مادِيّ", "ممدّ"], "correct": 0, "explain": "من (مدّ) ثلاثي معتل الآخر: مادّ."}, {"id": "a203", "type": "mcq", "prompt": "«البائع بيسره نادم». فعل اسم الفاعل (البائع) هو:", "options": ["بَاع", "بَيَّع", "أَبَاع", "استبَاع"], "correct": 0, "explain": "البائع من (بَاع)."}, {"id": "a204", "type": "mcq", "prompt": "«استعرت من صديق كتابًا». اسم الفاعل من (استعار):", "options": ["مُستعار", "مُستعير", "مُعِير", "مُعايِر"], "correct": 1, "explain": "من (استعار) غير الثلاثي: مُستعير."}]}, {"type": "quiz", "title": "نشاط (٣): حوّل اسم الفاعل إلى فعل", "badge": "تدريب", "items": [{"id": "a301", "type": "text", "prompt": "حوّل اسم الفاعل إلى فعل: «ذو الخُلُق مُتقبِّل للآخرين».", "accepted": ["يتقبل", "تقبل"], "explain": "الفعل: يتقبّل (أو تقبّل)."}, {"id": "a302", "type": "text", "prompt": "حوّل اسم الفاعل إلى فعل: «اللاعب مُشارك في المباريات».", "accepted": ["يشارك", "شارك"], "explain": "الفعل: يشارك (أو شارك)."}]}, {"type": "quiz", "title": "نشاط (٤): إنتاج جمل", "badge": "إنتاج", "note": "الأنشطة الإنتاجية مفتوحة الإجابة، فتُقيَّم ذاتيًا بمعايير التصحيح. في النسخة الكاملة تُراجع مع المعلّم أو تُقيَّم بقاعدة تصحيح.", "items": [{"id": "a401", "type": "self", "prompt": "مثّل في جملة من إنشائك: اسم فاعل من فعل ثلاثي أجوف.", "model": "المطلوب: اسم فاعل على وزن (فاعل) من فعل ثلاثي أجوف (وسطه حرف علة)، مثل ما ورد في الدرس: قائل من (قال)، وبار من (برَّ).<br>راجع: هل الفعل ثلاثي؟ هل وزنه فاعل؟", "modelTitle": "معايير التصحيح"}, {"id": "a402", "type": "self", "prompt": "مثّل في جملة من إنشائك: اسم فاعل مجموع جمع تكسير.", "model": "المطلوب: اسم فاعل جُمع جمع تكسير (يتغير بناء المفرد). راجع: هل الكلمة اسم فاعل؟ وهل جمعها تكسير لا جمع مذكر سالم؟", "modelTitle": "معايير التصحيح"}, {"id": "a403", "type": "self", "prompt": "مثّل في جملة من إنشائك: اسم فاعل من فعل خماسي.", "model": "المطلوب: اسم فاعل من فعل خماسي (مثل تسامح ← مُتسامح، تعلّم ← مُتعلّم). راجع: عدد حروف الفعل، وهل الميم مضمومة وما قبل الآخر مكسور.", "modelTitle": "معايير التصحيح"}]}, {"type": "quiz", "title": "نشاط (٥): نوع الفعل", "badge": "تدريب", "note": "الكتاب يطلب كذلك إعراب اسم الفاعل. اكتب الإعراب في كراستك؛ الإعراب يعتمد على موقع الكلمة في الجملة، ويُصحح مع المعلّم.", "items": [{"id": "a501", "type": "mcq", "prompt": "«يُعجبني الأصدقاء الناصحون». نوع فعل اسم الفاعل (الناصحون):", "options": ["ثلاثي", "غير ثلاثي"], "correct": 0, "explain": "الناصحون من (نصح): فعل ثلاثي."}, {"id": "a502", "type": "mcq", "prompt": "«يا بُنيّ، لا تكن مُتكبِّرًا». نوع فعل اسم الفاعل (مُتكبِّرًا):", "options": ["ثلاثي", "غير ثلاثي"], "correct": 1, "explain": "مُتكبِّرًا من (تكبّر): فعل غير ثلاثي (خماسي)."}, {"id": "a503", "type": "mcq", "prompt": "«المُقدِّر لقيمة الوقت مُفلح». نوع فعل اسم الفاعل (المُقدِّر):", "options": ["ثلاثي", "غير ثلاثي"], "correct": 1, "explain": "المُقدِّر من (قدّر): فعل غير ثلاثي."}]}]};</script>
+<script>(function(){
+  var L=window.LESSON, state={ans:{},total:0,autoMax:0,selfMax:0};
+  var wrap=document.getElementById('lesson');
+  function el(tag,cls,html){var e=document.createElement(tag);if(cls)e.className=cls;if(html!=null)e.innerHTML=html;return e;}
+  function ar(n){return String(n).replace(/\d/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[d];});}
+  function norm(s){
+    return (s||'').replace(/[\u064B-\u0652\u0670\u0640]/g,'')
+      .replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه')
+      .replace(/[.,،؛:!?؟"'\u060C\u061B\u061F()\-–—]/g,' ')
+      .replace(/\s+/g,' ').trim();
+  }
+  function pct(){var d=Object.keys(state.ans).length;return state.total?Math.round(d/state.total*100):0;}
+  function scoreAuto(){var s=0;for(var k in state.ans){if(state.ans[k].auto)s+=state.ans[k].pts;}return s;}
+  function scoreSelf(){var s=0;for(var k in state.ans){if(!state.ans[k].auto)s+=state.ans[k].pts;}return s;}
+  function bump(){
+    document.getElementById('fill').style.width=pct()+'%';
+    document.getElementById('pcount').textContent=ar(Object.keys(state.ans).length)+' من '+ar(state.total);
+    document.getElementById('pscore').textContent=ar(scoreAuto())+' من '+ar(state.autoMax);
+    if(Object.keys(state.ans).length===state.total) showResult();
+  }
+  function setAns(id,obj){state.ans[id]=obj;bump();}
+  var resBox=null;
+  function showResult(){
+    if(resBox) resBox.parentNode.removeChild(resBox);
+    resBox=el('div','res');
+    var a=scoreAuto(),sf=scoreSelf(),tot=a+sf,max=state.autoMax+state.selfMax;
+    var p=Math.round(tot/max*100);
+    var msg = p>=85?'ممتاز، المادة مستقرة عندك.':p>=70?'جيد، راجع الأسئلة اللي خسرت فيها درجات.':p>=50?'مقبول، محتاج مراجعة على الأجزاء اللي وقعت فيها.':'راجع الدرس تاني قبل ما تعيد.';
+    resBox.innerHTML='<h2>النتيجة</h2><div class="score">'+
+      '<div><b>'+ar(a)+' من '+ar(state.autoMax)+'</b><span>الأسئلة المصححة تلقائيًا</span></div>'+
+      '<div><b>'+ar(sf)+' من '+ar(state.selfMax)+'</b><span>الأسئلة اللي قيّمت نفسك فيها</span></div>'+
+      '<div><b>'+ar(tot)+' من '+ar(max)+'</b><span>الإجمالي ('+p+'%)</span></div></div>'+
+      '<p>'+msg+'</p>';
+    var b=el('button','btn ghost','أعد المحاولة من الأول');
+    b.onclick=function(){location.reload();};
+    resBox.appendChild(b);
+    var foot=document.querySelector('footer'); if(foot&&foot.parentNode){foot.parentNode.insertBefore(resBox,foot);}else{document.body.appendChild(resBox);}
+    resBox.scrollIntoView({behavior:'smooth',block:'start'});
+  }
+  function qCard(it,idx){
+    var c=el('div','q');c.id='q'+it.id;
+    var head=el('div','head');
+    head.appendChild(el('span','num',String(idx)));
+    var kind=it.type==='mcq'?'اختيار من متعدد':it.type==='clickword'?'حدد الكلمة':it.type==='text'?'إجابة قصيرة':(it.type==='self'?'إنتاج، تقييم ذاتي':'مقالي، تقييم ذاتي');
+    head.appendChild(el('span','chip '+(it.type==='mcq'?'mcq':(it.type==='open'||it.type==='self'?'open':'act')),kind));
+    if(it.tag) head.appendChild(el('span','tag',it.tag));
+    c.appendChild(head);
+    if(it.prompt) c.appendChild(el('div','txt',it.prompt));
+    var fb=el('div','fb');
+    if(it.type==='mcq'){
+      var box=el('div','opts');
+      it.options.forEach(function(o,i){
+        var b=el('button','opt','<span class="ltr">'+'أبجد'[i]+'</span><span>'+o+'</span>');
+        b.type='button';
+        b.onclick=function(){
+          if(c.dataset.done)return;
+          c.dataset.done='1';
+          Array.prototype.forEach.call(box.children,function(x,j){
+            x.disabled=true;
+            if(j===it.correct)x.classList.add('ok');
+            if(j===i&&i!==it.correct)x.classList.add('bad');
+          });
+          var ok=i===it.correct;
+          fb.className='fb show '+(ok?'ok':'bad');
+          fb.innerHTML=(ok?'<b>صح.</b> ':'<b>غلط.</b> ') + '<span class="ans">الإجابة الصحيحة: ' + 'أبجد'[it.correct] + ') ' + it.options[it.correct] + '</span>' + (it.explain?'<br>'+it.explain:'');
+          setAns(it.id,{auto:true,pts:ok?1:0});
+        };
+        box.appendChild(b);
+      });
+      c.appendChild(box);
+    }
+    if(it.type==='clickword'){
+      var wbox=el('div','words');
+      it.words.forEach(function(w,i){
+        var b=el('button','w',w);b.type='button';
+        b.onclick=function(){ if(c.dataset.done)return; b.classList.toggle('sel'); };
+        wbox.appendChild(b);
+      });
+      c.appendChild(wbox);
+      var chk=el('button','btn small','تحقق');
+      chk.onclick=function(){
+        if(c.dataset.done)return;
+        var picked=[];Array.prototype.forEach.call(wbox.children,function(b,i){if(b.classList.contains('sel'))picked.push(i);});
+        var want=it.correct.slice().sort(function(a,b){return a-b;});
+        var ok=picked.length===want.length&&picked.every(function(v,i){return v===want[i];});
+        c.dataset.done='1';
+        Array.prototype.forEach.call(wbox.children,function(b,i){
+          b.classList.remove('sel');
+          if(it.correct.indexOf(i)>-1)b.classList.add('ok');
+          else if(picked.indexOf(i)>-1)b.classList.add('bad');
+        });
+        chk.style.display='none';
+        fb.className='fb show '+(ok?'ok':'bad');
+        fb.innerHTML=(ok?'<b>صح.</b> ':'<b>مش مظبوط.</b> ')+(it.explain||'');
+        setAns(it.id,{auto:true,pts:ok?1:0});
+      };
+      c.appendChild(chk);
+    }
+    if(it.type==='text'){
+      var inp=document.createElement('input');inp.type='text';inp.placeholder='اكتب إجابتك هنا';inp.dir='rtl';
+      c.appendChild(inp);
+      var chk2=el('button','btn small','تحقق');
+      chk2.onclick=function(){
+        if(c.dataset.done)return;
+        var v=norm(inp.value);
+        var ok=it.accepted.some(function(a){return norm(a)===v;});
+        c.dataset.done='1';inp.disabled=true;chk2.style.display='none';
+        fb.className='fb show '+(ok?'ok':'bad');
+        fb.innerHTML=(ok?'<b>صح.</b> ':'<b>مش دقيق.</b> ')+'<span class="ans">الصيغة المطلوبة: '+it.accepted[0]+'</span>'+(it.explain?'<br>'+it.explain:'');
+        setAns(it.id,{auto:true,pts:ok?1:0});
+      };
+      c.appendChild(chk2);
+    }
+    if(it.type==='open'||it.type==='self'){
+      var ta=document.createElement('textarea');ta.rows=3;ta.placeholder='اكتب إجابتك الأول، وبعدين قارنها بالإجابة النموذجية';ta.dir='rtl';
+      c.appendChild(ta);
+      var rev=el('button','btn small','اعرض '+(it.type==='self'?'المعايير':'الإجابة النموذجية'));
+      var model=el('div','model');
+      model.innerHTML='<h4>'+(it.modelTitle||(it.type==='self'?'معايير التصحيح':'الإجابة النموذجية'))+'</h4>'+(it.modelHtml||('<p>'+it.model+'</p>'));
+      rev.onclick=function(){ model.classList.add('show'); rev.style.display='none'; sm.style.display='flex'; };
+      c.appendChild(rev);
+      var sm=el('div','selfmark');sm.style.display='none';
+      [['كاملة',1],['ناقصة',0.5],['لم أحقق',0]].forEach(function(pair){
+        var b=el('button','btn small',pair[0]);b.type='button';
+        b.onclick=function(){
+          Array.prototype.forEach.call(sm.children,function(x){x.classList.remove('on');});
+          b.classList.add('on');
+          setAns(it.id,{auto:false,pts:pair[1]});
+        };
+        sm.appendChild(b);
+      });
+      c.appendChild(model);c.appendChild(sm);
+    }
+    if(fb.className==='fb') c.appendChild(fb); else c.appendChild(fb);
+    return c;
+  }
+  var n=0;
+  L.blocks.forEach(function(blk){
+    if(blk.type==='teach'){
+      var s=el('div','teach',blk.html);
+      if(blk.title) wrap.appendChild(el('div','sec','<span class="n">شرح</span><h2>'+blk.title+'</h2>'));
+      wrap.appendChild(s);
+    } else {
+      wrap.appendChild(el('div','sec','<span class="n">'+(blk.badge||'تدريب')+'</span><h2>'+blk.title+'</h2>'));
+      if(blk.note) wrap.appendChild(el('div','note',blk.note));
+      blk.items.forEach(function(it){
+        n++;
+        var card=qCard(it,n);
+        if(blk.image){ var mb=el('div','mapbox','<img alt="خريطة النموذج" src="data:image/png;base64,'+blk.image+'">'); card.insertBefore(mb,card.children[1]); blk.image=null; }
+        wrap.appendChild(card);
+        state.total++;
+        if(it.type==='open'||it.type==='self') state.selfMax++; else state.autoMax++;
+      });
+    }
+  });
+  document.getElementById('totalcount').textContent=ar(state.total);
+  bump();
+})();
+</script>
+</body></html>
