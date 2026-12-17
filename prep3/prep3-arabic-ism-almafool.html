@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>اللغة العربية — القواعد النحوية: اسم المفعول</title>
+<style>:root{--ink:#12212e;--muted:#5b7080;--line:#dfe7ee;--bg:#eef3f7;--card:#fff;--brand:#0f6f6c;--brand2:#124b7a;--ok:#1a7f4b;--bad:#b3261e;--warn:#a5620a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI",Tahoma,"Noto Kufi Arabic",Arial,sans-serif;line-height:1.85;font-size:17px}
+.wrap{max-width:820px;margin:0 auto;padding:0 14px 90px}
+header.top{background:linear-gradient(135deg,var(--brand2),var(--brand));color:#fff;padding:26px 18px 22px;border-radius:0 0 22px 22px;box-shadow:0 6px 18px rgba(18,75,122,.18)}
+header.top .kicker{font-size:13px;opacity:.85;letter-spacing:.3px}
+header.top h1{margin:6px 0 4px;font-size:26px;line-height:1.4}
+header.top .sub{font-size:14px;opacity:.92}
+.src{margin-top:12px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);border-radius:10px;padding:8px 12px;font-size:13px}
+.bar{position:sticky;top:0;z-index:9;background:#fff;border-bottom:1px solid var(--line);padding:8px 14px;display:flex;gap:10px;align-items:center;font-size:14px;box-shadow:0 2px 8px rgba(0,0,0,.04)}
+.bar .track{flex:1;height:9px;background:#e3eaf1;border:1px solid #d3dee8;border-radius:99px;overflow:hidden}
+.bar .fill{height:100%;width:0;background:linear-gradient(90deg,var(--brand),var(--brand2));transition:width .3s}
+.bar b{font-variant-numeric:tabular-nums}
+.intro{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:16px 0}
+.intro h2{margin:0 0 8px;font-size:18px}
+.intro ul{margin:8px 0 0;padding-inline-start:20px}
+.intro li{margin:4px 0}
+.sec{margin:26px 0 10px;display:flex;align-items:center;gap:10px}
+.sec h2{margin:0;font-size:20px;color:var(--brand2)}
+.sec .n{background:var(--brand2);color:#fff;border-radius:10px;padding:2px 10px;font-size:14px}
+.teach{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:10px 0}
+.teach h3{margin:14px 0 6px;font-size:17px;color:var(--brand)}
+.teach h3:first-child{margin-top:0}
+.teach ul{margin:6px 0;padding-inline-start:22px}
+.teach li{margin:3px 0}
+.note{background:#fff8e6;border:1px solid #f0dfae;border-radius:10px;padding:8px 12px;font-size:14px;color:#6b4b06;margin:10px 0}
+.q{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:12px 0}
+.q .head{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:6px}
+.q .num{background:#eaf2f6;color:var(--brand2);font-weight:700;border-radius:8px;padding:1px 9px;font-size:14px}
+.chip{font-size:12px;border-radius:99px;padding:1px 9px;border:1px solid var(--line);color:var(--muted)}
+.chip.mcq{background:#e8f3ff;border-color:#c3dcf7;color:#15527f}
+.chip.open{background:#f4ecff;border-color:#ddc9f7;color:#5b2b93}
+.chip.act{background:#e9f7ef;border-color:#c4e6d3;color:#1a7f4b}
+.tag{font-size:12px;color:var(--muted);background:#f2f5f8;border-radius:99px;padding:1px 9px}
+.q .txt{font-weight:600;margin:4px 0 10px}
+.mapbox{background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px;text-align:center}
+.mapbox img{max-width:100%;height:auto;border-radius:8px}
+.opts{display:grid;gap:8px}
+.opt{display:flex;gap:10px;align-items:flex-start;background:#f8fafc;border:1.5px solid var(--line);border-radius:10px;padding:9px 12px;cursor:pointer;text-align:start;font:inherit;color:inherit;transition:.15s}
+.opt:hover{border-color:#b9cfdd;background:#f2f8fb}
+.opt .ltr{font-weight:700;color:var(--brand2);min-width:18px}
+.opt.sel{border-color:var(--brand2);background:#eaf3fb}
+.opt.ok{border-color:var(--ok);background:#eaf7f0}
+.opt.bad{border-color:var(--bad);background:#fdeeed}
+.opt[disabled]{cursor:default;opacity:1}
+.fb{margin-top:10px;border-radius:10px;padding:10px 12px;font-size:15px;display:none}
+.fb.show{display:block}
+.fb.ok{background:#eaf7f0;border:1px solid #bfe3cf;color:#155c37}
+.fb.bad{background:#fdeeed;border:1px solid #f3c6c2;color:#8c1d18}
+.fb .ans{font-weight:700}
+.words{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.w{background:#f4f7fa;border:1.5px solid var(--line);border-radius:8px;padding:4px 10px;cursor:pointer;font:inherit;color:inherit}
+.w:hover{border-color:#b9cfdd}
+.w.sel{background:#eaf3fb;border-color:var(--brand2)}
+.w.ok{background:#eaf7f0;border-color:var(--ok)}
+.w.bad{background:#fdeeed;border-color:var(--bad)}
+textarea,input[type=text]{width:100%;border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;font:inherit;color:inherit;background:#fbfdfe;resize:vertical}
+textarea:focus,input[type=text]:focus{outline:2px solid #bcd8ea;border-color:var(--brand2)}
+.btn{background:var(--brand2);color:#fff;border:0;border-radius:10px;padding:9px 18px;font:inherit;font-weight:600;cursor:pointer;margin-top:8px}
+.btn:hover{background:#0d3c63}
+.btn.ghost{background:#eef3f7;color:var(--brand2);border:1.5px solid var(--line)}
+.btn.small{padding:6px 12px;font-size:14px}
+.model{display:none;margin-top:10px;background:#f7f9fc;border:1px dashed #c8d6e2;border-radius:10px;padding:12px 14px}
+.model.show{display:block}
+.model h4{margin:0 0 6px;font-size:15px;color:var(--brand2)}
+.model p{margin:0;font-size:15.5px}
+.selfmark{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.selfmark .btn{background:#eef3f7;color:var(--ink);border:1.5px solid var(--line);margin:0}
+.selfmark .btn.on{background:var(--brand2);color:#fff;border-color:var(--brand2)}
+.res{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px;margin:24px 0}
+.res h2{margin:0 0 12px;color:var(--brand2)}
+.score{display:flex;gap:14px;flex-wrap:wrap;margin:10px 0}
+.score div{flex:1;min-width:150px;background:#f6f9fb;border:1px solid var(--line);border-radius:12px;padding:12px}
+.score b{display:block;font-size:24px;color:var(--brand2)}
+.score span{font-size:13px;color:var(--muted)}
+footer{margin-top:26px;font-size:12.5px;color:var(--muted);text-align:center;line-height:1.8}
+@media (max-width:520px){header.top h1{font-size:21px}body{font-size:16px}}
+</style></head><body>
+<header class="top">
+<div class="kicker">اللغة العربية · الصف الثالث الإعدادي</div>
+<h1>اسم المفعول · درس تفاعلي</h1>
+<div class="sub">الوحدة الأولى «قيم تحمي شبابنا» · القواعد النحوية (اسم المفعول)</div>
+<div class="src">المصدر: كتاب اللغة العربية، الصف الثالث الإعدادي، الفصل الدراسي الأول ٢٠٢٦/٢٠٢٧، وزارة التربية والتعليم، القواعد النحوية (اسم المفعول) ص٤٢، والأنشطة ص٤٣.</div>
+</header>
+<div class="bar"><div class="track"><div class="fill" id="fill"></div></div>
+<span>تم: <b id="pcount">0 / 0</b></span><span>·</span><span>تلقائي: <b id="pscore">0 / 0</b></span></div>
+<div class="wrap">
+<div class="intro"><h2>الدرس ده بيغطي إيه</h2><ul><li><b>الأمثلة زي ما هي في الكتاب (ص٤٢)</b>، وتحليلها، والقاعدة المستنتجة «أستنتج» بنصّها.</li><li><b>١٢ بندًا تُصحَّح تلقائيًا</b>: من أمثلة الكتاب وقواعده، ومن أنشطة ص٤٣ (٢ و٧).</li><li><b>٤ أسئلة مقالية</b> من أنشطة الكتاب ص٤٣: تكتب إجابتك الأول، وبعدين تفتح الإجابة النموذجية وتقيّم نفسك.</li></ul><div class="note">مفيش سؤال ولا إجابة هنا من بره الكتاب. الإجابات النموذجية للأسئلة المقالية مكتوبة من قواعد ص٤٢ بصياغتي، ومش من مفتاح إجابات رسمي (مفيش مفتاح في كتاب الطالب)، فلو المعلّم عنده صياغة تانية، صياغته هي المرجع.</div><div class="note">ممكن يختلف من مدرسة لمدرسة: بعض المدارس تطلب إعراب كل اسم مفعول في النشاط، وبعضها يكتفي بالاستخراج والوزن؛ راجع توجيه المدرسة قبل الاستخدام في الفصل.</div></div>
+<div id="lesson"></div>
+<footer>الدرس مبني على كتاب الوزارة: اللغة العربية · الصف الثالث الإعدادي · الترم الأول ٢٠٢٦/٢٠٢٧، ص٤٢–٤٣.<br>الإجابات النموذجية للأسئلة المقالية صياغة تعليمية من قواعد الكتاب ص٤٢، لأن كتاب الطالب ليس فيه مفتاح إجابات.</footer>
+</div>
+<script>window.LESSON = {"blocks": [{"type": "teach", "title": "الأمثلة كما هي في الكتاب (ص٤٢)", "html": "<p><b>المجموعة (١)</b></p><ul><li>الصاحبُ <b>المَوفُوق</b> به <b>مَحفُودٌ</b> بين الناس.</li><li>الشخصُ النَّبيهُ كرامتُه <b>مَصُونةٌ</b>.</li><li>أخطاءُ المُقتدِر عن خطيئه <b>مَغفُورٌ</b> عنها، و<b>مُجازًى</b> بالحُسنى.</li></ul><p><b>المجموعة (٢)</b></p><ul><li>ذو الخُلُقِ <b>مُكرَّمٌ</b> بين الناس.</li><li>الأبُ <b>مُقتَدًى</b> به.</li><li>إنَّ القويَّ <b>مُستَوفٍ</b> الحقَّ.</li></ul>"}, {"type": "teach", "title": "ألاحظ (ص٤٢)", "html": "<p>الكلماتُ الملوَّنة أسماءٌ مأخوذة من أفعال مبنية للمجهول، فـ(<b>المَوفُوق</b>) من (وُثِق)، و(<b>مَحفُود</b>) من (حَمِد)، و(<b>مَصُونة</b>) من (صِينَ)، و(<b>مَغفُور</b>) من (غُفِر)، و(<b>مُجازًى</b>) من (جُزِي)؛ فهي مشتقّة، وكلها جاءت لتدلّ على <b>من وقع عليه الفعل</b>؛ فهي <b>اسم مفعول</b>.</p><p><b>في المجموعة (١):</b> اسم المفعول مشتق من فعل <b>ثلاثي</b>، و(المَنهِيّ) فعلُه (نُهِيَ)، وجاء على وزن <b>مَفعُول</b>؛ إذن اسم المفعول من الفعل الثلاثي يُصاغ على وزن مَفعُول، مع ملاحظة أن الفعل الثلاثي <b>المعلَّل العين</b> تُردّ عينه إلى أصلها الواو أو الياء وتُحذَف واو مفعول، والفعل الثلاثي <b>المعلَّل اللام</b> إذا كانت لامه واوًا تُدغَم فيها واو مفعول، وإذا كانت لامه ياءً تُقلَب واوًا مفعولٍ وتُدغَم فيها.</p><p><b>في المجموعة (٢):</b> اسم المفعول مشتق من فعل <b>غير ثلاثي</b>، فـ(<b>مُكرَّم</b>) فعلُه (أُكرِم)، و(<b>مُقتَدًى</b>) فعلُه (اقتُدِي)، و(<b>مُستَوفِي</b>) فعلُه (استُوفِي)، وجاء على وزن <b>مُضارِعه</b> مع إبدال حرف المضارعة ميمًا مضمومةً وفتح ما قبل الآخر.</p>"}, {"type": "teach", "title": "أستنتج: القاعدة بنصّ الكتاب (ص٤٢)", "html": "<ul><li><b>اسم المفعول:</b> اسم مشتق من الفعل المبني للمجهول؛ للدلالة على من وقع عليه الفعل.</li><li>يُشتق اسم المفعول من الفعل: <b>١. الثلاثي:</b> على وزن <b>مَفعُول</b>، مع ملاحظة أن الفعل الثلاثي المعلَّل العين تُردّ عينه إلى أصلها الواو أو الياء وتُحذَف واو مفعول، والفعل الثلاثي المعلَّل اللام إذا كانت لامه واوًا تُدغَم فيها واو مفعول، وإذا كانت لامه ياءً تُقلَب واوًا مفعولٍ وتُدغَم فيها. <b>٢. غير الثلاثي:</b> على وزن <b>مُضارِعه</b> مع قلب حرف المضارعة ميمًا مضمومةً وفتح ما قبل الآخر.</li><li>يُعرَب اسم المفعول حسب موقعه في الجملة.</li><li>اسم المفعول <b>يُذكَّر، ويُؤنَّث، ويُثنَّى، ويُجمَع</b>.</li></ul>"}, {"type": "teach", "title": "جدول الصياغة من أمثلة الكتاب (ص٤٢)", "html": "<table><tr><th>اسم المفعول</th><th>فعله</th><th>ثلاثي أم غير ثلاثي</th><th>الوزن</th></tr><tr><td>المَوفُوق</td><td>وُثِق</td><td>ثلاثي</td><td>مَفعُول</td></tr><tr><td>مَحفُود</td><td>حَمِد</td><td>ثلاثي</td><td>مَفعُول</td></tr><tr><td>المَنهِيّ</td><td>نُهِيَ</td><td>ثلاثي (معلَّل اللام)</td><td>مَفعُول</td></tr><tr><td>مَصُونة</td><td>صِينَ</td><td>ثلاثي (معلَّل العين)</td><td>مَفعُولة</td></tr><tr><td>مَغفُور</td><td>غُفِر</td><td>ثلاثي</td><td>مَفعُول</td></tr><tr><td>مُجازًى</td><td>جُزِي</td><td>ثلاثي (معلَّل اللام)</td><td>مَفعُول</td></tr><tr><td>مُكرَّم</td><td>أُكرِم</td><td>غير ثلاثي</td><td>مُفعَّل (وزن المضارع)</td></tr><tr><td>مُقتَدًى</td><td>اقتُدِي</td><td>غير ثلاثي</td><td>مُفتَعَل (وزن المضارع)</td></tr><tr><td>مُستَوفِي</td><td>استُوفِي</td><td>غير ثلاثي</td><td>مُستَفعِل (وزن المضارع)</td></tr></table><p>الأعمدة كلها من ص٤٢، والوزن في الجدول مبني على قاعدة الصياغة نفسها.</p>"}, {"type": "teach", "title": "ملاحظة الكتاب: اسم الفاعل واسم المفعول على صورة واحدة (ص٤٣)", "html": "<p>في هامش نشاط (٧) ص٤٣ يقول الكتاب: <b>هناك أفعال يأتي منها اسم الفاعل واسم المفعول على نفس الصورة، ويُفرَّق بينهما بالمعنى والسياق</b>.</p><p>مثال من أنشطة الكتاب: (<b>مُعتَزّ</b>) في «الوطنُ مُعتَزٌّ به» اسم مفعول، لأن الوطن هو من وقع عليه الاعتزاز؛ وفي «المصريُّ مُعتَزٌّ بوطنه» اسم فاعل، لأن المصري هو المعتزّ. وكذلك (<b>مُشتاق</b>) اسم فاعل على وزن مُفتَعِل.</p>"}, {"type": "quiz", "badge": "تدريب", "title": "تدريب (١): ١٢ بندًا تُصحَّح تلقائيًا", "note": "البنود من أمثلة الكتاب وقواعده ص٤٢، ومن نشاطي (٢) و(٧) ص٤٣.", "items": [{"id": 1, "type": "mcq", "tag": "ص٤٢", "prompt": "اسم المفعول اسم مشتق من الفعل المبني للمجهول، يدل على:", "options": ["من وقع عليه الفعل", "من قام بالفعل أو اتصف به", "الفعل نفسه", "الزمن الذي وقع فيه الفعل"], "correct": 0, "explain": "ص٤٢: «اسم مشتق من الفعل المبني للمجهول؛ للدلالة على من وقع عليه الفعل»."}, {"id": 2, "type": "mcq", "tag": "ص٤٢", "prompt": "يُصاغ اسم المفعول من الفعل الثلاثي على وزن:", "options": ["مَفعُول", "فَاعِل", "مِفعَال", "مُفعِل"], "correct": 0, "explain": "ص٤٢: «اسم المفعول من الفعل الثلاثي يُصاغ على وزن مَفعُول»."}, {"id": 3, "type": "text", "tag": "ص٤٢", "prompt": "«الشخصُ النَّبيهُ كرامتُه مَصُونةٌ» — ما فعل اسم المفعول «مَصُونة»؟ اكتب الفعل وحده.", "accepted": ["صِينَ", "صين", "صِينَ (مبني للمجهول)"], "explain": "ص٤٢ يذكر أن فعل (مَصُونة) هو (صِينَ)، وهو فعل ثلاثي معلَّل العين، ولهذا حُذفت واو مفعول."}, {"id": 4, "type": "mcq", "tag": "ص٤٢", "prompt": "وزن كلمة «مَغفُور»:", "options": ["مَفعُول", "فَاعِل", "مُفعِل", "مِفعَل"], "correct": 0, "explain": "ص٤٢: (مَغفُور) من (غُفِر)، وهو ثلاثي، فوزنه مَفعُول."}, {"id": 5, "type": "mcq", "tag": "ص٤٢", "prompt": "«ذو الخُلُقِ مُكرَّمٌ بين الناس» — مُكرَّم اسم مفعول من الفعل:", "options": ["أكرَمَ", "كَرُمَ", "كَرَّمَ", "اكتَرَمَ"], "correct": 0, "explain": "ص٤٢: مُكرَّم فعلُه (أُكرِم)، فهو من غير الثلاثي، وجاء على وزن مضارعه (يُكرِم ← مُكرَّم)."}, {"id": 6, "type": "mcq", "tag": "ص٤٢", "prompt": "«إنَّ القويَّ مُستَوفٍ الحقَّ» — وزن «مُستَوفِي»:", "options": ["مُستَفعِل", "مُفتَعِل", "مَفعُول", "مُفعَّل"], "correct": 0, "explain": "ص٤٢: مُستَوفِي فعلُه (استُوفِي)، فيُصاغ على وزن مضارعه (يَستَوفي ← مُستَوفي)، أي مُستَفعِل."}, {"id": 7, "type": "clickword", "tag": "ص٤٢", "prompt": "حدِّد كل اسم مفعول في الكلمات الآتية، ثم اضغط «تحقق»:", "words": ["مُقتَدًى", "مُقتَدٍ", "مُقتدِر", "مَصُون", "صَائِن", "مُجازًى"], "correct": [0, 3, 5], "explain": "(مُقتَدًى) فعلُه اقتُدِي، و(مَصُون) فعلُه صِينَ، و(مُجازًى) فعلُه جُزِي؛ كلها أسماء مفعول. أما (مُقتَدٍ) و(مُقتدِر) و(صَائِن) فأسماء فاعل. الأزواج دي من أمثلة الكتاب ص٤٢."}, {"id": 8, "type": "mcq", "tag": "ص٤٢", "prompt": "يُعرَب اسم المفعول:", "options": ["حسب موقعه في الجملة", "دائمًا خبرًا مرفوعًا", "دائمًا مفعولًا به", "لا يُعرَب لأنه اسم مشتق"], "correct": 0, "explain": "ص٤٢: «يُعرَب اسم المفعول حسب موقعه في الجملة»."}, {"id": 9, "type": "text", "tag": "ص٤٢", "prompt": "أكمل: اسم المفعول من الفعل غير الثلاثي يُصاغ على وزن ... مع قلب حرف المضارعة ميمًا مضمومةً وفتح ما قبل الآخر.", "accepted": ["مضارعه", "المضارع", "مضارع الفعل", "وزن مضارعه", "مضارعة"], "explain": "ص٤٢: «على وزن مُضارِعه مع قلب حرف المضارعة ميمًا مضمومةً وفتح ما قبل الآخر»."}, {"id": 10, "type": "mcq", "tag": "ص٤٢", "prompt": "عند تثنية «مَغفُور» نقول:", "options": ["مَغفُورانِ", "مَغفُورُونَ", "مَغفَرانِ", "مَغفُورِين"], "correct": 0, "explain": "ص٤٢: اسم المفعول يُذكَّر ويُؤنَّث ويُثنَّى ويُجمَع، فمثناه مَغفُوران."}, {"id": 11, "type": "mcq", "tag": "نشاط ٧ ص٤٣", "prompt": "أيُّ الجمل الآتية بها اسم مفعول؟", "options": ["الوطنُ مُعتَزٌّ به في كل المحافل", "الغلامُ مُشتاقٌ إليه", "الشابُّ مُشتاقٌ إلى الغُلا", "المصريُّ مُعتَزٌّ بوطنه في كل المحافل"], "correct": 0, "explain": "نشاط (٧) ص٤٣، ومع هامش الكتاب: (مُعتَزّ به) اسم مفعول لأن الوطن وقع عليه الاعتزاز، أما (مُعتَزّ بوطنه) و(مُشتاق) فأسماء فاعل."}, {"id": 12, "type": "mcq", "tag": "نشاط ٢ ص٤٣", "prompt": "«الفضيلةُ مَحبُوبةٌ» — فعل اسم المفعول (مَحبُوبة) هو:", "options": ["حُبَّ", "حَبِيَ", "حابَّ", "استُحِبَّ"], "correct": 0, "explain": "نشاط (٢) ص٤٣: اسم المفعول (مَحبُوبة) فعلُه (حُبَّ)، فهو ثلاثي على وزن مَفعُولة."}]}, {"type": "quiz", "badge": "تقييم ذاتي", "title": "تدريب (٢): أسئلة الكتاب المقالية (٤ أسئلة)", "note": "دي أنشطة الكتاب نفسها ص٤٣. اكتب إجابتك الأول، وبعدين افتح الإجابة النموذجية وقيّم نفسك.", "items": [{"id": 101, "type": "open", "tag": "نشاط ١ ص٤٣", "prompt": "استخرج كل اسم مفعول في الجمل الآتية، ثم اذكر فعلَه مضبوطًا بالشكل، وبيِّن وزنه: ١) الأمانةُ مَصُونةٌ، والحقُّ مَفضًى به. ٢) لا بدَّ أن يكون صديقُك مُنتقًى من الأخيار. ٣) المُقتدِر مُستنكَرٌ تهاونُه. ٤) القيمُ المُرسَخة في نفوس الصغار تَدوم. ٥) كلمةُ الوالدين مُطاعةٌ ما دامت في الخير.", "modelHtml": "<table><tr><th>الجملة</th><th>اسم المفعول</th><th>فعله</th><th>الوزن</th></tr><tr><td>١</td><td>مَصُونة / مَفضًى به</td><td>صِينَ / أُفضِيَ</td><td>مَفعُولة / مُفعَل</td></tr><tr><td>٢</td><td>مُنتقًى</td><td>انتُقِيَ</td><td>مُفتَعَل</td></tr><tr><td>٣</td><td>مُستنكَر (والمُقتدِر اسم فاعل)</td><td>استُنكِرَ</td><td>مُستَفعَل</td></tr><tr><td>٤</td><td>المُرسَخة</td><td>أُرسِخَ</td><td>مُفعَلة</td></tr><tr><td>٥</td><td>مُطاعة</td><td>أُطِيعَ</td><td>مُفعَلة</td></tr></table><p>الإجابة دي صياغتي من قواعد ص٤٢، ومفيش مفتاح في كتاب الطالب، فقارنها مع تصحيح المعلّم.</p>"}, {"id": 102, "type": "open", "tag": "نشاط ٣ ص٤٣", "prompt": "حوِّل الفعل في كل جملة إلى اسم مفعول: ١) عُوقِبَ المتكاسل على إهماله. ٢) يُعطى صاحبُ القيم قدرًا عظيمًا.", "modelHtml": "<p>١) المتكاسلُ <b>مُعاقَبٌ</b> على إهماله. (من عُوقِبَ، غير ثلاثي، على وزن مضارعه: يُعاقَب ← مُعاقَب)</p><p>٢) صاحبُ القيم <b>مُعطًى</b> قدرًا عظيمًا. (من يُعطى، غير ثلاثي، على وزن مضارعه: يُعطى ← مُعطًى)</p>"}, {"id": 103, "type": "open", "tag": "نشاط ٤ ص٤٣", "prompt": "حوِّل كل اسم مفعول إلى فعل: ١) الشعبُ المصريُّ محترَمٌ. ٢) الصدقةُ المقدَّمة للفقير محفوظٌ أجرُها عند الله. ٣) المصريُّ مقدَّسةٌ أرضُه.", "modelHtml": "<p>١) <b>احتُرِمَ</b> الشعبُ المصري (أو: يُحترَم الشعبُ المصري).</p><p>٢) <b>قُدِّمت</b> الصدقةُ للفقير (أو: تُقدَّم)، و<b>حُفِظَ</b> أجرُها عند الله (أو: يُحفَظ).</p><p>٣) <b>قُدِّست</b> أرضُ المصري (أو: تُقدَّس).</p>"}, {"id": 104, "type": "self", "tag": "نشاط ٥ ص٤٣", "prompt": "مثِّل لما يأتي في جمل مفيدة من إنشائك: ١) اسم مفعول من فعل ثلاثي مضعَّف. ٢) اسم مفعول حُذفت منه واو مفعول. ٣) اسم مفعول من غير الثلاثي يشبه اسم الفاعل في الشكل تمامًا.", "modelTitle": "معايير التصحيح وأمثلة نموذجية", "modelHtml": "<ul><li><b>ثلاثي مضعَّف:</b> «الحبلُ <b>مَشدُودٌ</b> بإحكام» (من شَدَّ).</li><li><b>حُذفت منه واو مفعول:</b> «القولُ <b>مَقُولٌ</b> بالحق» (من قال)، و«الكرامةُ <b>مَصُونة</b>» (من صِينَ).</li><li><b>يشبه اسم الفاعل في الشكل:</b> «الجوابُ <b>مُختارٌ</b> بعناية» (من اختار؛ ومثلها مُعتَزّ ومُشتاق كما في هامش ص٤٣).</li></ul><p>المعيار: كل جملة مفيدة، وفيها اسم المفعول المطلوب، والفرق بينه وبين اسم الفاعل واضح من المعنى والسياق.</p>"}]}, {"type": "teach", "title": "ملخص الدرس (ص٤٢)", "html": "<ul><li>اسم المفعول مشتق من الفعل <b>المبني للمجهول</b>، ويدل على <b>من وقع عليه الفعل</b>.</li><li><b>الثلاثي:</b> وزن <b>مَفعُول</b>، مع ملاحظة المعلَّل العين (تُردّ عينه لأصلها وتُحذف واو مفعول) والمعلَّل اللام (إدغام أو قلب).</li><li><b>غير الثلاثي:</b> وزن <b>مُضارِعه</b> مع قلب حرف المضارعة ميمًا مضمومةً وفتح ما قبل الآخر.</li><li>يُعرَب حسب موقعه، ويُذكَّر ويُؤنَّث ويُثنَّى ويُجمَع.</li><li>خد بالك: بعض الأفعال يأتي منها اسم الفاعل واسم المفعول على صورة واحدة (مُختار، مُعتَزّ)، والفرق بالمعنى والسياق (ص٤٣).</li></ul>"}]};</script>
+<script>(function(){
+  var L=window.LESSON, state={ans:{},total:0,autoMax:0,selfMax:0};
+  var wrap=document.getElementById('lesson');
+  function el(tag,cls,html){var e=document.createElement(tag);if(cls)e.className=cls;if(html!=null)e.innerHTML=html;return e;}
+  function ar(n){return String(n).replace(/\d/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[d];});}
+  function norm(s){
+    return (s||'').replace(/[\u064B-\u0652\u0670\u0640]/g,'')
+      .replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه')
+      .replace(/[.,،؛:!?؟"'\u060C\u061B\u061F()\-–—]/g,' ')
+      .replace(/\s+/g,' ').trim();
+  }
+  function pct(){var d=Object.keys(state.ans).length;return state.total?Math.round(d/state.total*100):0;}
+  function scoreAuto(){var s=0;for(var k in state.ans){if(state.ans[k].auto)s+=state.ans[k].pts;}return s;}
+  function scoreSelf(){var s=0;for(var k in state.ans){if(!state.ans[k].auto)s+=state.ans[k].pts;}return s;}
+  function bump(){
+    document.getElementById('fill').style.width=pct()+'%';
+    document.getElementById('pcount').textContent=ar(Object.keys(state.ans).length)+' من '+ar(state.total);
+    document.getElementById('pscore').textContent=ar(scoreAuto())+' من '+ar(state.autoMax);
+    if(Object.keys(state.ans).length===state.total) showResult();
+  }
+  function setAns(id,obj){state.ans[id]=obj;bump();}
+  var resBox=null;
+  function showResult(){
+    if(resBox) resBox.parentNode.removeChild(resBox);
+    resBox=el('div','res');
+    var a=scoreAuto(),sf=scoreSelf(),tot=a+sf,max=state.autoMax+state.selfMax;
+    var p=Math.round(tot/max*100);
+    var msg = p>=85?'ممتاز، المادة مستقرة عندك.':p>=70?'جيد، راجع الأسئلة اللي خسرت فيها درجات.':p>=50?'مقبول، محتاج مراجعة على الأجزاء اللي وقعت فيها.':'راجع الدرس تاني قبل ما تعيد.';
+    resBox.innerHTML='<h2>النتيجة</h2><div class="score">'+
+      '<div><b>'+ar(a)+' من '+ar(state.autoMax)+'</b><span>الأسئلة المصححة تلقائيًا</span></div>'+
+      '<div><b>'+ar(sf)+' من '+ar(state.selfMax)+'</b><span>الأسئلة اللي قيّمت نفسك فيها</span></div>'+
+      '<div><b>'+ar(tot)+' من '+ar(max)+'</b><span>الإجمالي ('+p+'%)</span></div></div>'+
+      '<p>'+msg+'</p>';
+    var b=el('button','btn ghost','أعد المحاولة من الأول');
+    b.onclick=function(){location.reload();};
+    resBox.appendChild(b);
+    var foot=document.querySelector('footer'); if(foot&&foot.parentNode){foot.parentNode.insertBefore(resBox,foot);}else{document.body.appendChild(resBox);}
+    resBox.scrollIntoView({behavior:'smooth',block:'start'});
+  }
+  function qCard(it,idx){
+    var c=el('div','q');c.id='q'+it.id;
+    var head=el('div','head');
+    head.appendChild(el('span','num',String(idx)));
+    var kind=it.type==='mcq'?'اختيار من متعدد':it.type==='clickword'?'حدد الكلمة':it.type==='text'?'إجابة قصيرة':(it.type==='self'?'إنتاج، تقييم ذاتي':'مقالي، تقييم ذاتي');
+    head.appendChild(el('span','chip '+(it.type==='mcq'?'mcq':(it.type==='open'||it.type==='self'?'open':'act')),kind));
+    if(it.tag) head.appendChild(el('span','tag',it.tag));
+    c.appendChild(head);
+    if(it.prompt) c.appendChild(el('div','txt',it.prompt));
+    var fb=el('div','fb');
+    if(it.type==='mcq'){
+      var box=el('div','opts');
+      it.options.forEach(function(o,i){
+        var b=el('button','opt','<span class="ltr">'+'أبجد'[i]+'</span><span>'+o+'</span>');
+        b.type='button';
+        b.onclick=function(){
+          if(c.dataset.done)return;
+          c.dataset.done='1';
+          Array.prototype.forEach.call(box.children,function(x,j){
+            x.disabled=true;
+            if(j===it.correct)x.classList.add('ok');
+            if(j===i&&i!==it.correct)x.classList.add('bad');
+          });
+          var ok=i===it.correct;
+          fb.className='fb show '+(ok?'ok':'bad');
+          fb.innerHTML=(ok?'<b>صح.</b> ':'<b>غلط.</b> ') + '<span class="ans">الإجابة الصحيحة: ' + 'أبجد'[it.correct] + ') ' + it.options[it.correct] + '</span>' + (it.explain?'<br>'+it.explain:'');
+          setAns(it.id,{auto:true,pts:ok?1:0});
+        };
+        box.appendChild(b);
+      });
+      c.appendChild(box);
+    }
+    if(it.type==='clickword'){
+      var wbox=el('div','words');
+      it.words.forEach(function(w,i){
+        var b=el('button','w',w);b.type='button';
+        b.onclick=function(){ if(c.dataset.done)return; b.classList.toggle('sel'); };
+        wbox.appendChild(b);
+      });
+      c.appendChild(wbox);
+      var chk=el('button','btn small','تحقق');
+      chk.onclick=function(){
+        if(c.dataset.done)return;
+        var picked=[];Array.prototype.forEach.call(wbox.children,function(b,i){if(b.classList.contains('sel'))picked.push(i);});
+        var want=it.correct.slice().sort(function(a,b){return a-b;});
+        var ok=picked.length===want.length&&picked.every(function(v,i){return v===want[i];});
+        c.dataset.done='1';
+        Array.prototype.forEach.call(wbox.children,function(b,i){
+          b.classList.remove('sel');
+          if(it.correct.indexOf(i)>-1)b.classList.add('ok');
+          else if(picked.indexOf(i)>-1)b.classList.add('bad');
+        });
+        chk.style.display='none';
+        fb.className='fb show '+(ok?'ok':'bad');
+        fb.innerHTML=(ok?'<b>صح.</b> ':'<b>مش مظبوط.</b> ')+(it.explain||'');
+        setAns(it.id,{auto:true,pts:ok?1:0});
+      };
+      c.appendChild(chk);
+    }
+    if(it.type==='text'){
+      var inp=document.createElement('input');inp.type='text';inp.placeholder='اكتب إجابتك هنا';inp.dir='rtl';
+      c.appendChild(inp);
+      var chk2=el('button','btn small','تحقق');
+      chk2.onclick=function(){
+        if(c.dataset.done)return;
+        var v=norm(inp.value);
+        var ok=it.accepted.some(function(a){return norm(a)===v;});
+        c.dataset.done='1';inp.disabled=true;chk2.style.display='none';
+        fb.className='fb show '+(ok?'ok':'bad');
+        fb.innerHTML=(ok?'<b>صح.</b> ':'<b>مش دقيق.</b> ')+'<span class="ans">الصيغة المطلوبة: '+it.accepted[0]+'</span>'+(it.explain?'<br>'+it.explain:'');
+        setAns(it.id,{auto:true,pts:ok?1:0});
+      };
+      c.appendChild(chk2);
+    }
+    if(it.type==='open'||it.type==='self'){
+      var ta=document.createElement('textarea');ta.rows=3;ta.placeholder='اكتب إجابتك الأول، وبعدين قارنها بالإجابة النموذجية';ta.dir='rtl';
+      c.appendChild(ta);
+      var rev=el('button','btn small','اعرض '+(it.type==='self'?'المعايير':'الإجابة النموذجية'));
+      var model=el('div','model');
+      model.innerHTML='<h4>'+(it.modelTitle||(it.type==='self'?'معايير التصحيح':'الإجابة النموذجية'))+'</h4>'+(it.modelHtml||('<p>'+it.model+'</p>'));
+      rev.onclick=function(){ model.classList.add('show'); rev.style.display='none'; sm.style.display='flex'; };
+      c.appendChild(rev);
+      var sm=el('div','selfmark');sm.style.display='none';
+      [['كاملة',1],['ناقصة',0.5],['لم أحقق',0]].forEach(function(pair){
+        var b=el('button','btn small',pair[0]);b.type='button';
+        b.onclick=function(){
+          Array.prototype.forEach.call(sm.children,function(x){x.classList.remove('on');});
+          b.classList.add('on');
+          setAns(it.id,{auto:false,pts:pair[1]});
+        };
+        sm.appendChild(b);
+      });
+      c.appendChild(model);c.appendChild(sm);
+    }
+    if(fb.className==='fb') c.appendChild(fb); else c.appendChild(fb);
+    return c;
+  }
+  var n=0;
+  L.blocks.forEach(function(blk){
+    if(blk.type==='teach'){
+      var s=el('div','teach',blk.html);
+      if(blk.title) wrap.appendChild(el('div','sec','<span class="n">شرح</span><h2>'+blk.title+'</h2>'));
+      wrap.appendChild(s);
+    } else {
+      wrap.appendChild(el('div','sec','<span class="n">'+(blk.badge||'تدريب')+'</span><h2>'+blk.title+'</h2>'));
+      if(blk.note) wrap.appendChild(el('div','note',blk.note));
+      blk.items.forEach(function(it){
+        n++;
+        var card=qCard(it,n);
+        if(blk.image){ var mb=el('div','mapbox','<img alt="خريطة النموذج" src="data:image/png;base64,'+blk.image+'">'); card.insertBefore(mb,card.children[1]); blk.image=null; }
+        wrap.appendChild(card);
+        state.total++;
+        if(it.type==='open'||it.type==='self') state.selfMax++; else state.autoMax++;
+      });
+    }
+  });
+  var tc=document.getElementById('totalcount'); if(tc) tc.textContent=ar(state.total);
+  bump();
+})();
+</script>
+</body></html>
