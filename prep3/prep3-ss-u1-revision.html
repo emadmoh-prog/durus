@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الدراسات الاجتماعية — مراجعة الوحدة الأولى</title>
+<style>:root{--ink:#12212e;--muted:#5b7080;--line:#dfe7ee;--bg:#eef3f7;--card:#fff;--brand:#0f6f6c;--brand2:#124b7a;--ok:#1a7f4b;--bad:#b3261e;--warn:#a5620a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI",Tahoma,"Noto Kufi Arabic",Arial,sans-serif;line-height:1.85;font-size:17px}
+.wrap{max-width:820px;margin:0 auto;padding:0 14px 90px}
+header.top{background:linear-gradient(135deg,var(--brand2),var(--brand));color:#fff;padding:26px 18px 22px;border-radius:0 0 22px 22px;box-shadow:0 6px 18px rgba(18,75,122,.18)}
+header.top .kicker{font-size:13px;opacity:.85;letter-spacing:.3px}
+header.top h1{margin:6px 0 4px;font-size:26px;line-height:1.4}
+header.top .sub{font-size:14px;opacity:.92}
+.src{margin-top:12px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);border-radius:10px;padding:8px 12px;font-size:13px}
+.bar{position:sticky;top:0;z-index:9;background:#fff;border-bottom:1px solid var(--line);padding:8px 14px;display:flex;gap:10px;align-items:center;font-size:14px;box-shadow:0 2px 8px rgba(0,0,0,.04)}
+.bar .track{flex:1;height:9px;background:#e3eaf1;border:1px solid #d3dee8;border-radius:99px;overflow:hidden}
+.bar .fill{height:100%;width:0;background:linear-gradient(90deg,var(--brand),var(--brand2));transition:width .3s}
+.bar b{font-variant-numeric:tabular-nums}
+.intro{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:16px 0}
+.intro h2{margin:0 0 8px;font-size:18px}
+.intro ul{margin:8px 0 0;padding-inline-start:20px}
+.intro li{margin:4px 0}
+.sec{margin:26px 0 10px;display:flex;align-items:center;gap:10px}
+.sec h2{margin:0;font-size:20px;color:var(--brand2)}
+.sec .n{background:var(--brand2);color:#fff;border-radius:10px;padding:2px 10px;font-size:14px}
+.teach{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:10px 0}
+.teach h3{margin:14px 0 6px;font-size:17px;color:var(--brand)}
+.teach h3:first-child{margin-top:0}
+.teach ul{margin:6px 0;padding-inline-start:22px}
+.teach li{margin:3px 0}
+.note{background:#fff8e6;border:1px solid #f0dfae;border-radius:10px;padding:8px 12px;font-size:14px;color:#6b4b06;margin:10px 0}
+.q{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:12px 0}
+.q .head{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:6px}
+.q .num{background:#eaf2f6;color:var(--brand2);font-weight:700;border-radius:8px;padding:1px 9px;font-size:14px}
+.chip{font-size:12px;border-radius:99px;padding:1px 9px;border:1px solid var(--line);color:var(--muted)}
+.chip.mcq{background:#e8f3ff;border-color:#c3dcf7;color:#15527f}
+.chip.open{background:#f4ecff;border-color:#ddc9f7;color:#5b2b93}
+.chip.act{background:#e9f7ef;border-color:#c4e6d3;color:#1a7f4b}
+.tag{font-size:12px;color:var(--muted);background:#f2f5f8;border-radius:99px;padding:1px 9px}
+.q .txt{font-weight:600;margin:4px 0 10px}
+.mapbox{background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px;text-align:center}
+.mapbox img{max-width:100%;height:auto;border-radius:8px}
+.opts{display:grid;gap:8px}
+.opt{display:flex;gap:10px;align-items:flex-start;background:#f8fafc;border:1.5px solid var(--line);border-radius:10px;padding:9px 12px;cursor:pointer;text-align:start;font:inherit;color:inherit;transition:.15s}
+.opt:hover{border-color:#b9cfdd;background:#f2f8fb}
+.opt .ltr{font-weight:700;color:var(--brand2);min-width:18px}
+.opt.sel{border-color:var(--brand2);background:#eaf3fb}
+.opt.ok{border-color:var(--ok);background:#eaf7f0}
+.opt.bad{border-color:var(--bad);background:#fdeeed}
+.opt[disabled]{cursor:default;opacity:1}
+.fb{margin-top:10px;border-radius:10px;padding:10px 12px;font-size:15px;display:none}
+.fb.show{display:block}
+.fb.ok{background:#eaf7f0;border:1px solid #bfe3cf;color:#155c37}
+.fb.bad{background:#fdeeed;border:1px solid #f3c6c2;color:#8c1d18}
+.fb .ans{font-weight:700}
+.words{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.w{background:#f4f7fa;border:1.5px solid var(--line);border-radius:8px;padding:4px 10px;cursor:pointer;font:inherit;color:inherit}
+.w:hover{border-color:#b9cfdd}
+.w.sel{background:#eaf3fb;border-color:var(--brand2)}
+.w.ok{background:#eaf7f0;border-color:var(--ok)}
+.w.bad{background:#fdeeed;border-color:var(--bad)}
+textarea,input[type=text]{width:100%;border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;font:inherit;color:inherit;background:#fbfdfe;resize:vertical}
+textarea:focus,input[type=text]:focus{outline:2px solid #bcd8ea;border-color:var(--brand2)}
+.btn{background:var(--brand2);color:#fff;border:0;border-radius:10px;padding:9px 18px;font:inherit;font-weight:600;cursor:pointer;margin-top:8px}
+.btn:hover{background:#0d3c63}
+.btn.ghost{background:#eef3f7;color:var(--brand2);border:1.5px solid var(--line)}
+.btn.small{padding:6px 12px;font-size:14px}
+.model{display:none;margin-top:10px;background:#f7f9fc;border:1px dashed #c8d6e2;border-radius:10px;padding:12px 14px}
+.model.show{display:block}
+.model h4{margin:0 0 6px;font-size:15px;color:var(--brand2)}
+.model p{margin:0;font-size:15.5px}
+.selfmark{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.selfmark .btn{background:#eef3f7;color:var(--ink);border:1.5px solid var(--line);margin:0}
+.selfmark .btn.on{background:var(--brand2);color:#fff;border-color:var(--brand2)}
+.res{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px;margin:24px 0}
+.res h2{margin:0 0 12px;color:var(--brand2)}
+.score{display:flex;gap:14px;flex-wrap:wrap;margin:10px 0}
+.score div{flex:1;min-width:150px;background:#f6f9fb;border:1px solid var(--line);border-radius:12px;padding:12px}
+.score b{display:block;font-size:24px;color:var(--brand2)}
+.score span{font-size:13px;color:var(--muted)}
+footer{margin-top:26px;font-size:12.5px;color:var(--muted);text-align:center;line-height:1.8}
+@media (max-width:520px){header.top h1{font-size:21px}body{font-size:16px}}
+</style></head><body>
+<header class="top">
+<div class="kicker">الدراسات الاجتماعية · الصف الثالث الإعدادي</div>
+<h1>مراجعة الوحدة الأولى</h1>
+<div class="sub">الوحدة الأولى «الملامح الطبيعية والحضارية لقارات العالم الجديد» · مراجعة على تقييم الوحدة في الكتاب</div>
+<div class="src">المصدر: منهج الدراسات الاجتماعية، الصف الثالث الإعدادي، الفصل الدراسي الأول ٢٠٢٦/٢٠٢٧، وزارة التربية والتعليم، الوحدة الأولى ص٨–٣٣ وتقييم الوحدة ص٣٤–٣٥. الشرح والأسئلة بصياغتي، وليست نقلًا من أي كتاب خارجي.</div>
+</header>
+<div class="bar"><div class="track"><div class="fill" id="fill"></div></div>
+<span>تم: <b id="pcount">0 / 0</b></span><span>·</span><span>تلقائي: <b id="pscore">0 / 0</b></span></div>
+<div class="wrap">
+<div class="intro"><h2>المراجعة دي بتغطي إيه</h2><ul><li><b>١٤ بندًا تُصحَّح تلقائيًا</b> على دروس الوحدة الثلاثة: الموقع ومظاهر السطح، وحضارتا المايا والإنكا، والكشوف الجغرافية.</li><li><b>٦ أسئلة مقالية</b> على نمط تقييم الوحدة في الكتاب ص٣٤–٣٥ (تصويب، وعلاقات، وتفسير، ونتائج، ومقارنة، ودليل)، بإجابات نموذجية تفتح بعد ما تكتب.</li><li>الأسئلة كلها من إعدادي على محتوى الوحدة، ولا تعتمد على أي خريطة مرقّمة.</li></ul><div class="note">المحتوى يتبع منهج الوزارة ويشير إلى صفحات الكتاب، وهو صياغتي لا نقل لنصه. الإجابات النموذجية صياغتي أيضًا، وليست من مفتاح إجابات رسمي.</div><div class="note">ممكن يختلف من مدرسة لمدرسة: مستوى التفصيل المطلوب في الأسئلة المقالية؛ راجع توجيه المدرسة.</div></div>
+<div id="lesson"></div>
+<footer>المراجعة تتبع منهج وزارة التربية والتعليم: الدراسات الاجتماعية · الصف الثالث الإعدادي · الترم الأول ٢٠٢٦/٢٠٢٧، الوحدة الأولى ص٨–٣٥، بصياغتي.</footer>
+</div>
+<script>window.LESSON = {"blocks": [{"type": "teach", "title": "خريطة المراجعة", "html": "<table><tr><th>الدرس</th><th>أهم ما يُسأل عنه</th><th>الصفحات</th></tr><tr><td>الأول: الموقع ومظاهر السطح</td><td>قارات العالم الجديد ومساحاتها، وأهمية الموقع، ومظاهر سطح أمريكا الشمالية والجنوبية وأستراليا</td><td>ص٨–١٦</td></tr><tr><td>الثاني: الحضارات القديمة</td><td>المايا والإنكا: الموقع، والحكم، والاقتصاد، والدين، والثقافة، والعمارة، وأوجه الشبه مع مصر القديمة</td><td>ص١٧–٢٢</td></tr><tr><td>الثالث: الكشوف الجغرافية</td><td>الدوافع، والمستكشفون، والنتائج، وتجارة الرقيق</td><td>ص٢٦–٣٣</td></tr></table>"}, {"type": "quiz", "badge": "تدريب", "title": "الجزء الأول: ١٤ بندًا تُصحَّح تلقائيًا", "items": [{"id": "r1", "type": "mcq", "tag": "ص٨", "prompt": "أيُّ التالي يمثل قارات العالم الجديد؟", "options": ["الأمريكتان وأستراليا والقارة القطبية الجنوبية", "الأمريكتان وحدهما", "أستراليا وأوروبا", "آسيا وإفريقيا"], "correct": 0, "explain": "ص٨: الأمريكتان وأستراليا والقارة القطبية الجنوبية (أنتاركتيكا)."}, {"id": "r2", "type": "mcq", "tag": "ص٨", "prompt": "أصغر قارات العالم مساحةً:", "options": ["أستراليا", "أمريكا الشمالية", "أمريكا الجنوبية", "أنتاركتيكا"], "correct": 0, "explain": "ص٨: أستراليا نحو ٧.٨ مليون كم²."}, {"id": "r3", "type": "mcq", "tag": "ص١٢–١٣", "prompt": "أطول سلاسل جبال أمريكا الجنوبية:", "options": ["الأنديز", "روكي", "الأبلاش", "الحاجز الكبير"], "correct": 0, "explain": "ص١٢–١٣: الأنديز على الساحل الغربي."}, {"id": "r4", "type": "mcq", "tag": "ص١١", "prompt": "ينتهي نهر المسيسيبي في:", "options": ["خليج المكسيك", "المحيط الهادي", "البحر الكاريبي", "الخليج الأسترالي الكبير"], "correct": 0, "explain": "ص١١: يصب في خليج المكسيك."}, {"id": "r5", "type": "mcq", "tag": "ص١٤", "prompt": "الهضبة التي تشغل نحو ثلثي أستراليا:", "options": ["هضبة غرب أستراليا", "هضبة البرازيل", "هضبة لبرادور", "هضبة المكسيك"], "correct": 0, "explain": "ص١٤: هضبة غرب أستراليا، ويغلب عليها الطابع الصحراوي."}, {"id": "r6", "type": "mcq", "tag": "ص٩–١٠", "prompt": "قناة بنما تصل بين:", "options": ["المحيط الهادي والأطلنطي", "الهندي والهادي", "الأطلنطي والهندي", "القطبي الشمالي والهادي"], "correct": 0, "explain": "ص٩–١٠: شُقّت في مضيق بنما لتصل الهادي بالأطلنطي."}, {"id": "r7", "type": "mcq", "tag": "ص١٧–١٨", "prompt": "أين قامت حضارة المايا؟", "options": ["أقصى جنوب أمريكا الشمالية", "غرب أمريكا الجنوبية", "وسط أستراليا", "شمال إفريقيا"], "correct": 0, "explain": "ص١٨: أقصى جنوب أمريكا الشمالية، والإنكا في غرب أمريكا الجنوبية."}, {"id": "r8", "type": "mcq", "tag": "ص١٨", "prompt": "كم يومًا كانت سنة المايا في تقويمهم؟", "options": ["٣٦٥ يومًا", "٣٥٠ يومًا", "٣٦٠ يومًا", "٣٧٥ يومًا"], "correct": 0, "explain": "ص١٨: ٣٦٥ يومًا بعد رصد حركة النجوم والكواكب."}, {"id": "r9", "type": "mcq", "tag": "ص١٩", "prompt": "ما وسيلة التسجيل والعدّ عند الإنكا؟", "options": ["الكيبو", "الكتابة التصويرية", "الهيروغليفية", "الألواح الطينية"], "correct": 0, "explain": "ص١٩: الكيبو، حبال ملوّنة معقودة."}, {"id": "r10", "type": "mcq", "tag": "ص١٩", "prompt": "ما اللغة التي تحدّث بها الإنكا؟", "options": ["الكيتشوا", "اللاتينية", "العربية", "الهيروغليفية"], "correct": 0, "explain": "ص١٩: الكيتشوا، انتقلت بالسماع."}, {"id": "r11", "type": "mcq", "tag": "ص٢٠", "prompt": "لماذا أُطلق اسم «أمريكا» على القارتين؟", "options": ["نسبة إلى أميريجو فسبوتشي", "نسبة إلى كولومبوس", "نسبة إلى ماجلان", "نسبة إلى جيمس كوك"], "correct": 0, "explain": "ص٢٨: لأنه قرّر أن الأرض المكتشفة عالم جديد لا آسيا."}, {"id": "r12", "type": "mcq", "tag": "ص٢٨", "prompt": "من قاد أول رحلة بحرية تُطيف بالعالم؟", "options": ["ماجلان وأكملها رفاقه", "كولومبوس", "فسبوتشي", "جيمس كوك"], "correct": 0, "explain": "ص٢٨: ماجلان، وعاد رفاقه إلى إسبانيا عام ١٥٢٢م."}, {"id": "r13", "type": "mcq", "tag": "ص٢٩", "prompt": "ما النتيجة الاقتصادية للكشوف الجغرافية؟", "options": ["صار المحيط الأطلنطي طريقًا رئيسيًا للتجارة العالمية", "انقطعت التجارة بين أوروبا وأمريكا", "توقفت تجارة التوابل", "تراجعت المدن الأوروبية"], "correct": 0, "explain": "ص٢٩: الأطلنطي صار الطريق الرئيسي، وازدهرت تجارة التوابل."}, {"id": "r14", "type": "mcq", "tag": "ص٢٩–٣٢", "prompt": "ماذا ترتّب على هجرات الأوروبيين إلى العالم الجديد؟", "options": ["أثر سلبي على السكان الأصليين وشعوب إفريقيا", "انتهاء الحضارات القديمة دون أثر", "توقف الهجرات بعدها", "تراجع أهمية المحيط الأطلنطي"], "correct": 0, "explain": "ص٢٩–٣٢: تهجير للسكان الأصليين وسلب لحقوقهم، وتجارة رقيق كان أثرها مدمّرًا على إفريقيا."}]}, {"type": "quiz", "badge": "تقييم ذاتي", "title": "الجزء الثاني: ٦ أسئلة مقالية", "note": "على نمط تقييم الوحدة ص٣٤–٣٥، بصياغتي. اكتب إجابتك الأول، ثم افتح الإجابة النموذجية وقيّم نفسك.", "items": [{"id": "s1", "type": "self", "tag": "على نمط ص٣٤", "prompt": "صحّح العبارات الآتية: ١) رفضت إسبانيا تمويل رحلة كولومبوس. ٢) أستراليا أكبر قارات العالم الجديد مساحةً. ٣) استخدم الإنكا الكتابة التصويرية في التسجيل.", "modelHtml": "<ol><li>بل <b>موّلت</b> إسبانيا رحلته بعد أن أقنعها بفكرة الوصول إلى آسيا غربًا (ص٢٨).</li><li>أستراليا <b>أصغر</b> القارات مساحةً (ص٨).</li><li>لم يعرف الإنكا الكتابة التقليدية، واستخدم <b>الكيبو</b> (ص١٩).</li></ol>"}, {"id": "s2", "type": "self", "tag": "على نمط ص٣٤", "prompt": "ما العلاقة بين: ١) رحلة ماجلان وكروية الأرض؟ ٢) شكل السواحل وقيام الموانئ الطبيعية في شرق أمريكا الشمالية؟", "modelHtml": "<p>١) رحلته أول طواف بحري حول العالم، فكانت <b>دليلًا عمليًا</b> على كروية الأرض (ص٢٨).</p><p>٢) السهل الشرقي متسع وفيه خلجان كثيرة، فقامت على هذه الخلجان <b>موانئ طبيعية</b> (ص١١).</p>"}, {"id": "s3", "type": "self", "tag": "على نمط ص٣٤", "prompt": "فسّر: ١) ضيق السهول الساحلية غرب أمريكا الجنوبية. ٢) اهتمام المايا بعلم الفلك. ٣) سعي الأوروبيين إلى طرق بحرية جديدة.", "modelHtml": "<p>١) لقرب سلاسل الجبال (الأنديز) من الساحل، فتحصر السهل بينها وبين البحر (ص١٢–١٣).</p><p>٢) لضبط الزراعة والاحتفالات الدينية، فرصدوا النجوم والكواكب ووضعوا تقويمًا من ٣٦٥ يومًا (ص١٨).</p><p>٣) لأن الطرق البرية كانت تمر بأراضي العثمانيين والمماليك وتُثقل برسوم المرور، فبحثوا عن طريق بحري مباشر إلى الهند وشرق آسيا (ص٢٧).</p>"}, {"id": "s4", "type": "self", "tag": "على نمط ص٣٤", "prompt": "ما النتائج المترتبة على: ١) حفر قناة بنما؟ ٢) تقدّم الإنكا في الحساب؟ ٣) هجرات الأوروبيين إلى العالم الجديد؟", "modelHtml": "<p>١) اتصل الهادي بالأطلنطي، فقصرت رحلات السفن وصار الموقع أكثر أهمية استراتيجيًا (ص٩–١٠).</p><p>٢) استعانوا به في تنظيم أمورهم وسجلاتهم بالكيبو، وإن لم يبلغ تقويمهم دقة تقويم المايا (ص١٩).</p><p>٣) أثر سلبي على السكان الأصليين (تهجير وسلب حقوق)، وانتشار تجارة الرقيق التي أنهكت إفريقيا (ص٢٩–٣٢).</p>"}, {"id": "s5", "type": "self", "tag": "على نمط ص٣٤", "prompt": "قارن بين: ١) أمريكا الشمالية وأستراليا من حيث الموقع الجغرافي وأهم الجزر. ٢) حضارتي المايا والإنكا من حيث نظام الحكم.", "modelHtml": "<table><tr><th>وجه المقارنة</th><th>أمريكا الشمالية</th><th>أستراليا</th></tr><tr><td>الموقع الجغرافي</td><td>شمالها القطبي الشمالي، وشرقها الأطلنطي، وغربها الهادي</td><td>جنوب خط الاستواء بين الهندي والهادي</td></tr><tr><td>أهم الجزر</td><td>جرينلاند أكبر جزر القارة</td><td>تسمانيا</td></tr></table><p><b>الحكم:</b> المايا مدن مستقلة لكل مدينة ملك ومجلس والحكم وراثي (ص١٨)، والإنكا حكم مركزي قوي وراثي داخل الأسرة الحاكمة (ص١٩).</p>"}, {"id": "s6", "type": "self", "tag": "على نمط ص٣٤", "prompt": "دلّل على: ١) تقدّم الإنكا في العمارة والهندسة. ٢) دور العلم في نجاح الكشوف الجغرافية. ٣) سيادة المظهر الهضبي على أستراليا.", "modelHtml": "<p>١) بنوا المعابد والقصور بكتل حجرية ضخمة منحوتة بإتقان، ومنها <b>ماتشو بيتشو</b> على قمة جبلية (ص٢٠).</p><p>٢) وفّرت الرياضيات والفلك والجغرافيا، مع السفن وأدوات الملاحة، تحديد الاتجاهات والمواقع بدقة (ص٢٦).</p><p>٣) هضبة الغرب تشغل نحو ثلثي مساحة القارة ويغلب عليها الطابع الصحراوي (ص١٤).</p>"}]}, {"type": "teach", "title": "خلاصة سريعة قبل الامتحان", "html": "<ul><li><b>الأرقام التي تُسأل عنها:</b> ٢٤.٢ و١٧.٨ و٧.٨ مليون كم²، وسنة المايا ٣٦٥ يومًا، وماتشو بيتشو تراث عالمي ١٩٨٣م، ورحلة ماجلان انتهت ١٥٢٢م.</li><li><b>الأسماء:</b> الأنديز وروكي والأبلاش والحاجز الكبير، والمسيسيبي ومري ودارلنج، وجرينلاند وتسمانيا.</li><li><b>الحضارات:</b> المايا (مدن مستقلة، كتابة تصويرية، فلك)، والإنكا (حكم مركزي، كيبو، كيتشوا، ماتشو بيتشو).</li><li><b>الكشوف:</b> كولومبوس وفسبوتشي وماجلان وكوك، ثم النتائج السياسية والاقتصادية والعلمية والاجتماعية.</li></ul>"}]};</script>
+<script>(function(){
+  var L=window.LESSON, state={ans:{},total:0,autoMax:0,selfMax:0};
+  var wrap=document.getElementById('lesson');
+  function el(tag,cls,html){var e=document.createElement(tag);if(cls)e.className=cls;if(html!=null)e.innerHTML=html;return e;}
+  function ar(n){return String(n).replace(/\d/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[d];});}
+  function norm(s){
+    return (s||'').replace(/[\u064B-\u0652\u0670\u0640]/g,'')
+      .replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه')
+      .replace(/[.,،؛:!?؟"'\u060C\u061B\u061F()\-–—]/g,' ')
+      .replace(/\s+/g,' ').trim();
+  }
+  function pct(){var d=Object.keys(state.ans).length;return state.total?Math.round(d/state.total*100):0;}
+  function scoreAuto(){var s=0;for(var k in state.ans){if(state.ans[k].auto)s+=state.ans[k].pts;}return s;}
+  function scoreSelf(){var s=0;for(var k in state.ans){if(!state.ans[k].auto)s+=state.ans[k].pts;}return s;}
+  function bump(){
+    document.getElementById('fill').style.width=pct()+'%';
+    document.getElementById('pcount').textContent=ar(Object.keys(state.ans).length)+' من '+ar(state.total);
+    document.getElementById('pscore').textContent=ar(scoreAuto())+' من '+ar(state.autoMax);
+    if(Object.keys(state.ans).length===state.total) showResult();
+  }
+  function setAns(id,obj){state.ans[id]=obj;bump();}
+  var resBox=null;
+  function showResult(){
+    if(resBox) resBox.parentNode.removeChild(resBox);
+    resBox=el('div','res');
+    var a=scoreAuto(),sf=scoreSelf(),tot=a+sf,max=state.autoMax+state.selfMax;
+    var p=Math.round(tot/max*100);
+    var msg = p>=85?'ممتاز، المادة مستقرة عندك.':p>=70?'جيد، راجع الأسئلة اللي خسرت فيها درجات.':p>=50?'مقبول، محتاج مراجعة على الأجزاء اللي وقعت فيها.':'راجع الدرس تاني قبل ما تعيد.';
+    resBox.innerHTML='<h2>النتيجة</h2><div class="score">'+
+      '<div><b>'+ar(a)+' من '+ar(state.autoMax)+'</b><span>الأسئلة المصححة تلقائيًا</span></div>'+
+      '<div><b>'+ar(sf)+' من '+ar(state.selfMax)+'</b><span>الأسئلة اللي قيّمت نفسك فيها</span></div>'+
+      '<div><b>'+ar(tot)+' من '+ar(max)+'</b><span>الإجمالي ('+p+'%)</span></div></div>'+
+      '<p>'+msg+'</p>';
+    var b=el('button','btn ghost','أعد المحاولة من الأول');
+    b.onclick=function(){location.reload();};
+    resBox.appendChild(b);
+    var foot=document.querySelector('footer'); if(foot&&foot.parentNode){foot.parentNode.insertBefore(resBox,foot);}else{document.body.appendChild(resBox);}
+    resBox.scrollIntoView({behavior:'smooth',block:'start'});
+  }
+  function qCard(it,idx){
+    var c=el('div','q');c.id='q'+it.id;
+    var head=el('div','head');
+    head.appendChild(el('span','num',String(idx)));
+    var kind=it.type==='mcq'?'اختيار من متعدد':it.type==='clickword'?'حدد الكلمة':it.type==='text'?'إجابة قصيرة':(it.type==='self'?'إنتاج، تقييم ذاتي':'مقالي، تقييم ذاتي');
+    head.appendChild(el('span','chip '+(it.type==='mcq'?'mcq':(it.type==='open'||it.type==='self'?'open':'act')),kind));
+    if(it.tag) head.appendChild(el('span','tag',it.tag));
+    c.appendChild(head);
+    if(it.prompt) c.appendChild(el('div','txt',it.prompt));
+    var fb=el('div','fb');
+    if(it.type==='mcq'){
+      var box=el('div','opts');
+      it.options.forEach(function(o,i){
+        var b=el('button','opt','<span class="ltr">'+'أبجد'[i]+'</span><span>'+o+'</span>');
+        b.type='button';
+        b.onclick=function(){
+          if(c.dataset.done)return;
+          c.dataset.done='1';
+          Array.prototype.forEach.call(box.children,function(x,j){
+            x.disabled=true;
+            if(j===it.correct)x.classList.add('ok');
+            if(j===i&&i!==it.correct)x.classList.add('bad');
+          });
+          var ok=i===it.correct;
+          fb.className='fb show '+(ok?'ok':'bad');
+          fb.innerHTML=(ok?'<b>صح.</b> ':'<b>غلط.</b> ') + '<span class="ans">الإجابة الصحيحة: ' + 'أبجد'[it.correct] + ') ' + it.options[it.correct] + '</span>' + (it.explain?'<br>'+it.explain:'');
+          setAns(it.id,{auto:true,pts:ok?1:0});
+        };
+        box.appendChild(b);
+      });
+      c.appendChild(box);
+    }
+    if(it.type==='clickword'){
+      var wbox=el('div','words');
+      it.words.forEach(function(w,i){
+        var b=el('button','w',w);b.type='button';
+        b.onclick=function(){ if(c.dataset.done)return; b.classList.toggle('sel'); };
+        wbox.appendChild(b);
+      });
+      c.appendChild(wbox);
+      var chk=el('button','btn small','تحقق');
+      chk.onclick=function(){
+        if(c.dataset.done)return;
+        var picked=[];Array.prototype.forEach.call(wbox.children,function(b,i){if(b.classList.contains('sel'))picked.push(i);});
+        var want=it.correct.slice().sort(function(a,b){return a-b;});
+        var ok=picked.length===want.length&&picked.every(function(v,i){return v===want[i];});
+        c.dataset.done='1';
+        Array.prototype.forEach.call(wbox.children,function(b,i){
+          b.classList.remove('sel');
+          if(it.correct.indexOf(i)>-1)b.classList.add('ok');
+          else if(picked.indexOf(i)>-1)b.classList.add('bad');
+        });
+        chk.style.display='none';
+        fb.className='fb show '+(ok?'ok':'bad');
+        fb.innerHTML=(ok?'<b>صح.</b> ':'<b>مش مظبوط.</b> ')+(it.explain||'');
+        setAns(it.id,{auto:true,pts:ok?1:0});
+      };
+      c.appendChild(chk);
+    }
+    if(it.type==='text'){
+      var inp=document.createElement('input');inp.type='text';inp.placeholder='اكتب إجابتك هنا';inp.dir='rtl';
+      c.appendChild(inp);
+      var chk2=el('button','btn small','تحقق');
+      chk2.onclick=function(){
+        if(c.dataset.done)return;
+        var v=norm(inp.value);
+        var ok=it.accepted.some(function(a){return norm(a)===v;});
+        c.dataset.done='1';inp.disabled=true;chk2.style.display='none';
+        fb.className='fb show '+(ok?'ok':'bad');
+        fb.innerHTML=(ok?'<b>صح.</b> ':'<b>مش دقيق.</b> ')+'<span class="ans">الصيغة المطلوبة: '+it.accepted[0]+'</span>'+(it.explain?'<br>'+it.explain:'');
+        setAns(it.id,{auto:true,pts:ok?1:0});
+      };
+      c.appendChild(chk2);
+    }
+    if(it.type==='open'||it.type==='self'){
+      var ta=document.createElement('textarea');ta.rows=3;ta.placeholder='اكتب إجابتك الأول، وبعدين قارنها بالإجابة النموذجية';ta.dir='rtl';
+      c.appendChild(ta);
+      var rev=el('button','btn small','اعرض '+(it.type==='self'?'المعايير':'الإجابة النموذجية'));
+      var model=el('div','model');
+      model.innerHTML='<h4>'+(it.modelTitle||(it.type==='self'?'معايير التصحيح':'الإجابة النموذجية'))+'</h4>'+(it.modelHtml||('<p>'+it.model+'</p>'));
+      rev.onclick=function(){ model.classList.add('show'); rev.style.display='none'; sm.style.display='flex'; };
+      c.appendChild(rev);
+      var sm=el('div','selfmark');sm.style.display='none';
+      [['كاملة',1],['ناقصة',0.5],['لم أحقق',0]].forEach(function(pair){
+        var b=el('button','btn small',pair[0]);b.type='button';
+        b.onclick=function(){
+          Array.prototype.forEach.call(sm.children,function(x){x.classList.remove('on');});
+          b.classList.add('on');
+          setAns(it.id,{auto:false,pts:pair[1]});
+        };
+        sm.appendChild(b);
+      });
+      c.appendChild(model);c.appendChild(sm);
+    }
+    if(fb.className==='fb') c.appendChild(fb); else c.appendChild(fb);
+    return c;
+  }
+  var n=0;
+  L.blocks.forEach(function(blk){
+    if(blk.type==='teach'){
+      var s=el('div','teach',blk.html);
+      if(blk.title) wrap.appendChild(el('div','sec','<span class="n">شرح</span><h2>'+blk.title+'</h2>'));
+      wrap.appendChild(s);
+    } else {
+      wrap.appendChild(el('div','sec','<span class="n">'+(blk.badge||'تدريب')+'</span><h2>'+blk.title+'</h2>'));
+      if(blk.note) wrap.appendChild(el('div','note',blk.note));
+      blk.items.forEach(function(it){
+        n++;
+        var card=qCard(it,n);
+        if(blk.image){ var mb=el('div','mapbox','<img alt="خريطة النموذج" src="data:image/png;base64,'+blk.image+'">'); card.insertBefore(mb,card.children[1]); blk.image=null; }
+        wrap.appendChild(card);
+        state.total++;
+        if(it.type==='open'||it.type==='self') state.selfMax++; else state.autoMax++;
+      });
+    }
+  });
+  var tc=document.getElementById('totalcount'); if(tc) tc.textContent=ar(state.total);
+  bump();
+})();
+</script>
+</body></html>
